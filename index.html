@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#090e15">
+<meta name="theme-color" content="#070b10">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -18,58 +18,62 @@
 <style>
 :root{
   --bg:#070b10;--panel:#0e151f;--panel2:#0a1018;--line:#ffffff12;--muted:#8290a1;--text:#f4f7fb;
-  --lime:#c7ff43;--cyan:#28b8d2;--red:#f04452;--gold:#f2c65d;--silver:#cbd5e1;--bronze:#cd7f32;--diamond:#3b82f6;--champ:#a855f7
+  --lime:#c7ff43;--cyan:#28b8d2;--red:#f04452;--gold:#f2c65d
 }
 *{box-sizing:border-box}
 body{margin:0;background:radial-gradient(ellipse at 50% -20%,#182732 0,transparent 55%),var(--bg);color:var(--text);font-family:'DM Sans',system-ui,sans-serif;min-height:100vh;padding-bottom:96px}
 button,input,select{font:inherit}
 button{cursor:pointer;color:inherit}
-.app{max-width:820px;margin:auto;padding:16px 15px 28px}
-.top{display:flex;align-items:center;gap:11px;padding:4px 1px 12px}
-.avatar{width:42px;height:42px;border-radius:999px;background:linear-gradient(145deg,#d9ff7b,#74a52b);color:#131d07;display:grid;place-items:center;font-weight:900;font-size:13px;flex:0 0 auto;border:2px solid #c7ff4355}
+.app{max-width:820px;margin:auto;padding:14px 12px 28px}
+.top{display:flex;align-items:center;gap:10px;padding:4px 1px 12px}
+.avatar{width:40px;height:40px;border-radius:999px;background:linear-gradient(145deg,#d9ff7b,#74a52b);color:#131d07;display:grid;place-items:center;font-weight:900;font-size:13px;flex:0 0 auto;border:2px solid #c7ff4355}
 .avatar.opp{background:linear-gradient(145deg,#5ce1f6,#1d7fa0);color:#061820;border-color:#28b8d266}
 .topmain{flex:1;min-width:0}
-.topname{font-size:13px;font-weight:900;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.topname{font-size:13px;font-weight:900;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .level{font-size:9px;color:var(--lime);border:1px solid #c7ff4344;background:#c7ff4312;border-radius:6px;padding:2px 6px}
 .xp{height:5px;border-radius:9px;background:#ffffff13;margin-top:6px;overflow:hidden}
 .xp i{display:block;height:100%;background:var(--lime);border-radius:9px;transition:width .25s}
 .topstats{display:flex;gap:10px;font-size:11px;font-weight:800;align-items:center}
 .topstats span:first-child{color:#ff9d54}
 .topstats span:nth-child(2){color:#69d9e8}
-.modebar{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid #c7ff4329;background:#c7ff430b;color:#c5d3e0;border-radius:10px;padding:7px 11px;font-size:9px;letter-spacing:.12em;font-weight:800;margin-bottom:13px}
+.modebar{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid #c7ff4329;background:#c7ff430b;color:#c5d3e0;border-radius:10px;padding:7px 11px;font-size:9px;letter-spacing:.12em;font-weight:800;margin-bottom:12px}
 .modebar b{color:var(--lime)}
-.chips{display:flex;gap:7px;overflow:auto;padding:1px 0 13px;scrollbar-width:none}
+.chips{display:flex;gap:7px;overflow:auto;padding:1px 0 12px;scrollbar-width:none}
 .chip{white-space:nowrap;border:1px solid var(--line);background:#0f1620;color:#93a1b1;border-radius:9px;padding:8px 12px;font-size:10px;font-weight:800}
 .chip.active{color:#10170a;border-color:var(--lime);background:var(--lime)}
 .eyebrow{font-size:9px;letter-spacing:.16em;color:#7e8da0;font-weight:800;text-transform:uppercase}
-.heading{font-size:20px;font-weight:900;letter-spacing:-.03em}
+.heading{font-size:19px;font-weight:900;letter-spacing:-.03em}
 .sub{color:var(--muted);font-size:11px;line-height:1.45}
 .row{display:flex;align-items:center;gap:8px}
 .between{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.card{background:linear-gradient(155deg,#111924,#0b1119);border:1px solid var(--line);border-radius:17px;padding:15px;margin-bottom:12px;box-shadow:0 12px 30px #0004}
-.card.hi{border-color:#c7ff4348;background:linear-gradient(155deg,#172219,#0c1315)}
+.card{background:linear-gradient(155deg,#111924,#0b1119);border:1px solid var(--line);border-radius:17px;padding:14px;margin-bottom:12px;box-shadow:0 12px 30px #0004}
+.card.hi{border-color:#c7ff4348;background:linear-gradient(155deg,#162019,#0b1215)}
 .seg{display:flex;padding:3px;background:#070c12;border:1px solid var(--line);border-radius:10px}
 .seg button{border:0;background:none;color:#8492a2;font-size:9px;font-weight:900;padding:6px 10px;border-radius:7px}
 .seg button.active{background:var(--lime);color:#10170a}
-.mapgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-@media(max-width:600px){.mapgrid{grid-template-columns:1fr}}
-.mapwrap{background:#070c13;border:1px solid #ffffff0f;border-radius:14px;padding:10px;min-height:290px;position:relative;display:flex;flex-direction:column;align-items:center}
-.maphost{width:100%;min-height:255px;display:flex;justify-content:center;align-items:center}
+
+.mapgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.mapwrap{background:#070c13;border:1px solid #ffffff0f;border-radius:14px;padding:8px 4px;min-height:245px;position:relative;display:flex;flex-direction:column;align-items:center;overflow:hidden}
+.maphost{width:100%;min-height:225px;display:flex;justify-content:center;align-items:center}
 .maphost .body-chart-container{width:100%!important;height:auto!important;padding:0!important}
-.maphost .body-chart-svg{width:100%!important;height:auto!important;max-width:320px!important;max-height:420px!important;display:block;margin:auto;filter:drop-shadow(0 10px 22px #0008)}
-.maphost path.body-chart-muscle{cursor:pointer;stroke:#070c13!important;stroke-width:.45!important;transition:filter .15s,opacity .15s}
-.maphost path.body-chart-muscle[data-lr-selected="true"]{stroke:#f4f7fb!important;stroke-width:1.3!important;filter:drop-shadow(0 0 5px #c7ff43)}
-.pill{font-size:8px;letter-spacing:.12em;font-weight:800;border:1px solid var(--line);background:#0c131d;color:#9eb0c2;padding:5px 9px;border-radius:99px;text-transform:uppercase}
-.legend{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:11px 4px 2px;color:#9aa8b8;font-size:9px;font-weight:700}
-.dot{display:inline-block;width:8px;height:8px;border-radius:99px;margin-right:4px;vertical-align:middle}
+.maphost .body-chart-svg{width:100%!important;height:auto!important;max-width:250px!important;max-height:360px!important;display:block;margin:auto;filter:drop-shadow(0 8px 18px #0008)}
+.maphost path.body-chart-muscle{stroke:#070c13!important;stroke-width:.35!important;transition:fill .18s,filter .18s}
+.maphost path.body-chart-muscle[data-lr-disabled="true"]{fill:#363e4a!important;pointer-events:none!important;cursor:default!important}
+.maphost path.body-chart-muscle[data-lr-disabled="false"]{cursor:pointer}
+.maphost path.body-chart-muscle[data-lr-selected="true"]{stroke:#ffffffcc!important;stroke-width:.75!important;filter:brightness(1.16) drop-shadow(0 0 2.5px #ffffff66)}
+.pill{font-size:8px;letter-spacing:.12em;font-weight:800;border:1px solid var(--line);background:#0c131d;color:#9eb0c2;padding:4px 8px;border-radius:99px;text-transform:uppercase;margin-bottom:4px}
+
+.rankbox{background:#070b10;border:1px solid #ffffff14;border-radius:16px;padding:12px 8px;margin-top:12px}
+.rankrow5{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-bottom:10px}
+.rankrow4{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;max-width:86%;margin:0 auto}
+.rankitem{display:flex;flex-direction:column;align-items:center;text-align:center;padding:4px 2px;border-radius:10px;border:1px solid transparent}
+.rankitem.current{background:#ffffff09;border-color:#ffffff24}
+.rankitem svg{width:44px;height:44px;display:block;filter:drop-shadow(0 4px 8px #0009)}
+.rankitem span{font-size:10px;font-weight:800;margin-top:3px;letter-spacing:.01em}
+
 .progbar{height:8px;border-radius:99px;background:#ffffff12;overflow:hidden;margin:10px 0}
 .progbar i{display:block;height:100%;background:var(--lime);border-radius:99px;transition:width .25s}
 .targetbox{border:1px solid #c7ff4355;background:#c7ff430d;border-radius:13px;padding:12px;margin-top:10px}
-.catcard{border:1px solid var(--line);background:#090f17;border-radius:13px;margin-top:9px;overflow:hidden}
-.cathead{width:100%;background:none;border:0;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left}
-.catbody{padding:0 12px 12px;display:flex;flex-direction:column;gap:8px}
-.subrow{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#0d141f;cursor:pointer}
-.subrow.active{border-color:#c7ff4366;background:#c7ff4310}
 .badge{font-size:8px;font-weight:900;letter-spacing:.08em;padding:4px 7px;border-radius:6px;border:1px solid #ffffff20;text-transform:uppercase;white-space:nowrap}
 .btn{border:0;background:var(--lime);color:#10170a;font-weight:900;font-size:10px;letter-spacing:.06em;padding:11px 14px;border-radius:10px;text-transform:uppercase}
 .btn.ghost{background:#141e2b;color:#dce5ef;border:1px solid var(--line)}
@@ -90,6 +94,9 @@ button{cursor:pointer;color:inherit}
 .listrow .grow{flex:1;min-width:0}
 .listrow b{font-size:12px;font-weight:800}
 .listrow small{display:block;color:#8290a1;font-size:10px;margin-top:2px}
+.tagrow{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.mtag{font-size:9px;font-weight:800;padding:3px 7px;border-radius:6px;background:#ffffff0a;border:1px solid #ffffff18;color:#cbd5e1}
+.mtag.xp{border-color:#c7ff4344;color:var(--lime);background:#c7ff4310}
 .codebox{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px dashed #c7ff4366;background:#070c12;border-radius:12px;padding:12px 14px;margin-top:8px;font-weight:900;font-size:15px;letter-spacing:.18em;color:var(--lime)}
 .switch{position:relative;width:44px;height:24px;border-radius:99px;background:#263242;border:0;flex:0 0 auto;transition:background .2s}
 .switch.on{background:var(--lime)}
@@ -108,7 +115,6 @@ button{cursor:pointer;color:inherit}
 .nav button.active::before{content:"";position:absolute;top:0;left:26%;right:26%;height:2px;border-radius:99px;background:var(--lime)}
 .toast{position:fixed;z-index:50;bottom:92px;left:50%;transform:translateX(-50%);background:var(--lime);color:#10170a;padding:10px 16px;border-radius:11px;font-size:11px;font-weight:900;box-shadow:0 10px 28px #0009;white-space:nowrap;max-width:92vw;overflow:hidden;text-overflow:ellipsis}
 .empty{padding:18px;text-align:center;color:#8493a5;font-size:11px;line-height:1.55}
-.footnote{font-size:9px;color:#6c7c90;line-height:1.5;margin-top:9px}
 .hide{display:none!important}
 </style>
 <script src="https://unpkg.com/body-muscles/dist/umd/body-muscles.umd.min.js"></script>
@@ -119,24 +125,24 @@ button{cursor:pointer;color:inherit}
 <body>
 <div class="app">
   <header class="top">
-    <div class="avatar" id="topAvatar">EL</div>
+    <div class="avatar" id="topAvatar">TU</div>
     <div class="topmain">
       <div class="topname">
-        <span id="nick">ELIA.EXE</span>
+        <span id="nick">TUCANO</span>
         <span class="level">LV. <span id="level">01</span></span>
         <span class="badge" id="topCode">LFT-0000</span>
       </div>
-      <div class="xp"><i id="xpbar" style="width:15%"></i></div>
+      <div class="xp"><i id="xpbar" style="width:20%"></i></div>
     </div>
     <div class="topstats">
       <span>🔥 <b id="streak">0</b></span>
-      <span>⚡ <b id="avgPts">0</b></span>
+      <span>⚡ <b id="avgPts">150</b></span>
     </div>
   </header>
 
   <div class="modebar">
-    <span id="modeStatus">● CLOUD SYNC · FIREBASE</span>
-    <b id="authStatus">OSPITE</b>
+    <span>● CLOUD SYNC · FIREBASE</span>
+    <b id="authStatus">LOCALE / OSPITE</b>
   </div>
 
   <main id="screen"></main>
@@ -166,52 +172,129 @@ try {
   auth = firebase.auth();
   db = firebase.firestore();
 } catch (e) {
-  console.warn('Firebase init warning:', e);
+  console.warn('Firebase init:', e);
 }
 
-const DISTRICTS = [
-  { id:'lower_chest', cat:'Chest', catIt:'Petto', name:'Lower chest', it:'Petto basso', exId:'bench', exName:'Panca piana bilanciere', refRatio:1.15 },
-  { id:'upper_chest', cat:'Chest', catIt:'Petto', name:'Upper chest', it:'Petto alto', exId:'incline', exName:'Panca inclinata manubri/bilanciere', refRatio:0.95 },
-  { id:'shoulders_front', cat:'Shoulders', catIt:'Spalle', name:'Front & Side delts', it:'Deltoidi anteriori e laterali', exId:'ohp', exName:'Military press', refRatio:0.75 },
-  { id:'shoulders_rear', cat:'Shoulders', catIt:'Spalle', name:'Rear delts', it:'Deltoidi posteriori', exId:'lateral', exName:'Alzate laterali / posteriori', refRatio:0.45 },
-  { id:'biceps', cat:'Arms', catIt:'Braccia', name:'Biceps', it:'Bicipiti', exId:'curl', exName:'Curl bilanciere', refRatio:0.55 },
-  { id:'triceps', cat:'Arms', catIt:'Braccia', name:'Triceps', it:'Tricipiti', exId:'pushdown', exName:'Pushdown / French press', refRatio:0.65 },
-  { id:'core_abs', cat:'Core', catIt:'Addome', name:'Abs & Core', it:'Addome e core', exId:'crunch', exName:'Cable crunch', refRatio:0.60 },
-  { id:'lats', cat:'Back', catIt:'Schiena', name:'Lats & Upper back', it:'Dorsali e schiena alta', exId:'pullup', exName:'Trazioni / Lat machine', refRatio:1.05 },
-  { id:'lower_back', cat:'Back', catIt:'Schiena', name:'Erectors & Lower back', it:'Lombari e catena posteriore', exId:'deadlift', exName:'Stacco da terra', refRatio:1.50 },
-  { id:'quads', cat:'Legs', catIt:'Gambe', name:'Quadriceps', it:'Quadricipiti', exId:'squat', exName:'Squat bilanciere', refRatio:1.35 },
-  { id:'hamstrings', cat:'Legs', catIt:'Gambe', name:'Hamstrings & Glutes', it:'Femorali e glutei', exId:'rdl', exName:'Stacco rumeno / Hip thrust', refRatio:1.25 }
-];
-
-const MACROS = [
-  { key:'Chest', it:'Petto', ids:['lower_chest','upper_chest'] },
-  { key:'Shoulders', it:'Spalle', ids:['shoulders_front','shoulders_rear'] },
-  { key:'Arms', it:'Braccia', ids:['biceps','triceps'] },
-  { key:'Core', it:'Addome', ids:['core_abs'] },
-  { key:'Back', it:'Schiena', ids:['lats','lower_back'] },
-  { key:'Legs', it:'Gambe', ids:['quads','hamstrings'] }
-];
-
 const RANKS = [
-  { name:'UNRANKED', min:0, max:149, color:'#667487' },
-  { name:'BRONZE', min:150, max:299, color:'#cd7f32' },
-  { name:'SILVER', min:300, max:449, color:'#cbd5e1' },
-  { name:'GOLD', min:450, max:599, color:'#f2c65d' },
-  { name:'PLATINUM', min:600, max:749, color:'#28b8d2' },
-  { name:'DIAMOND', min:750, max:849, color:'#3b82f6' },
-  { name:'CHAMPION', min:850, max:1000, color:'#a855f7' }
+  { id:'wood',     name:'Wood',     min:0,   max:149,  color:'#b86b28', stroke:'#6b3a10', gem:'#8a4b16', wings:0 },
+  { id:'bronze',   name:'Bronze',   min:150, max:269,  color:'#c88a55', stroke:'#6e4726', gem:'#e0a370', wings:1 },
+  { id:'silver',   name:'Silver',   min:270, max:389,  color:'#c5d1d8', stroke:'#5d6c75', gem:'#eef6fa', wings:1 },
+  { id:'gold',     name:'Gold',     min:390, max:509,  color:'#e8c547', stroke:'#8a6d14', gem:'#fff099', wings:2 },
+  { id:'platinum', name:'Platinum', min:510, max:629,  color:'#5ad4b0', stroke:'#1f755c', gem:'#a6ffe3', wings:2 },
+  { id:'diamond',  name:'Diamond',  min:630, max:749,  color:'#8ea4f8', stroke:'#3d4f9c', gem:'#ced9ff', wings:3 },
+  { id:'champion', name:'Champion', min:750, max:859,  color:'#d37ef2', stroke:'#72268f', gem:'#f3bfff', wings:3 },
+  { id:'titan',    name:'Titan',    min:860, max:949,  color:'#e03c48', stroke:'#6e1219', gem:'#ff858e', wings:4 },
+  { id:'olympian', name:'Olympian', min:950, max:1000, color:'#5ce1f6', stroke:'#b89b28', gem:'#d4faff', wings:4 }
 ];
+
+const MUSCLES = [
+  { id:'chest',      name:'Pettorali',             en:'Pectorals',        cat:'Petto',   keyEx:'Panca piana bilanciere', refRatio:1.15 },
+  { id:'delts_ant',  name:'Deltoidi Anteriori',    en:'Front Deltoids',   cat:'Spalle',  keyEx:'Military press',         refRatio:0.75 },
+  { id:'delts_lat',  name:'Deltoidi Laterali',     en:'Lateral Deltoids', cat:'Spalle',  keyEx:'Alzate laterali',        refRatio:0.35 },
+  { id:'delts_post', name:'Deltoidi Posteriori',   en:'Rear Deltoids',    cat:'Spalle',  keyEx:'Face pull / Aperture',   refRatio:0.40 },
+  { id:'biceps',     name:'Bicipiti',              en:'Biceps Brachii',   cat:'Braccia', keyEx:'Curl bilanciere',        refRatio:0.55 },
+  { id:'triceps',    name:'Tricipiti',             en:'Triceps Brachii',  cat:'Braccia', keyEx:'Pushdown / French press',refRatio:0.65 },
+  { id:'forearms',   name:'Avambracci',            en:'Forearms',         cat:'Braccia', keyEx:'Hammer curl / Wrist curl',refRatio:0.45 },
+  { id:'abs',        name:'Addominali',            en:'Rectus Abdominis', cat:'Addome',  keyEx:'Cable crunch / Plank',   refRatio:0.60 },
+  { id:'obliques',   name:'Obliqui',               en:'Obliques',         cat:'Addome',  keyEx:'Russian twist / Woodchop',refRatio:0.55 },
+  { id:'traps',      name:'Trapezio',              en:'Trapezius',        cat:'Schiena', keyEx:'Scrollate / Rematore',   refRatio:1.10 },
+  { id:'lats',       name:'Gran Dorsale',          en:'Latissimus Dorsi', cat:'Schiena', keyEx:'Trazioni / Lat machine', refRatio:1.05 },
+  { id:'upper_back', name:'Romboidi e Alta Schiena', en:'Upper Back',     cat:'Schiena', keyEx:'Rematore bilanciere',    refRatio:0.95 },
+  { id:'lower_back', name:'Lombari / Erettori',    en:'Erector Spinae',   cat:'Schiena', keyEx:'Stacco da terra',        refRatio:1.50 },
+  { id:'glutes',     name:'Glutei',                en:'Gluteus',          cat:'Gambe',   keyEx:'Hip thrust',             refRatio:1.45 },
+  { id:'quads',      name:'Quadricipiti',          en:'Quadriceps',       cat:'Gambe',   keyEx:'Squat bilanciere',       refRatio:1.35 },
+  { id:'adductors',  name:'Adduttori',             en:'Adductors',        cat:'Gambe',   keyEx:'Adductor machine / Squat',refRatio:0.95 },
+  { id:'hamstrings', name:'Femorali',              en:'Hamstrings',       cat:'Gambe',   keyEx:'Stacco rumeno / Leg curl',refRatio:1.20 },
+  { id:'calves',     name:'Polpacci',              en:'Calves',           cat:'Gambe',   keyEx:'Calf raise',             refRatio:1.30 }
+];
+
+const EXERCISE_DB = [
+  { name:'Panca piana bilanciere', isTime:false, targets:[['chest',1.0],['delts_ant',0.45],['triceps',0.50]] },
+  { name:'Panca inclinata bilanciere / manubri', isTime:false, targets:[['chest',1.0],['delts_ant',0.60],['triceps',0.45]] },
+  { name:'Panca declinata', isTime:false, targets:[['chest',1.0],['triceps',0.50],['delts_ant',0.35]] },
+  { name:'Chest Press Macchinario', isTime:false, targets:[['chest',1.0],['delts_ant',0.40],['triceps',0.45]] },
+  { name:'Dip alle parallele', isTime:false, targets:[['chest',0.85],['triceps',1.0],['delts_ant',0.50]] },
+  { name:'Military Press / Overhead Press', isTime:false, targets:[['delts_ant',1.0],['delts_lat',0.55],['triceps',0.55],['traps',0.35]] },
+  { name:'Shoulder Press Macchinario', isTime:false, targets:[['delts_ant',1.0],['delts_lat',0.60],['triceps',0.50]] },
+  { name:'Alzate laterali manubri / cavi', isTime:false, targets:[['delts_lat',1.0],['traps',0.30]] },
+  { name:'Face Pull ai cavi', isTime:false, targets:[['delts_post',1.0],['upper_back',0.65],['traps',0.50],['biceps',0.25]] },
+  { name:'Trazioni alla sbarra (Pull-up)', isTime:false, targets:[['lats',1.0],['upper_back',0.60],['biceps',0.55],['forearms',0.40]] },
+  { name:'Lat Machine avanti', isTime:false, targets:[['lats',1.0],['upper_back',0.50],['biceps',0.50],['forearms',0.30]] },
+  { name:'Pulley basso / Row Macchinario', isTime:false, targets:[['upper_back',1.0],['lats',0.75],['delts_post',0.40],['biceps',0.45]] },
+  { name:'Rematore con bilanciere', isTime:false, targets:[['upper_back',1.0],['lats',0.80],['lower_back',0.45],['delts_post',0.45],['biceps',0.45]] },
+  { name:'Stacco da terra (Deadlift)', isTime:false, targets:[['lower_back',1.0],['glutes',0.85],['hamstrings',0.80],['quads',0.55],['traps',0.60],['forearms',0.55]] },
+  { name:'Stacco Rumeno (RDL)', isTime:false, targets:[['hamstrings',1.0],['glutes',0.85],['lower_back',0.65],['forearms',0.40]] },
+  { name:'Curl bilanciere', isTime:false, targets:[['biceps',1.0],['forearms',0.45]] },
+  { name:'Hammer Curl (Curl a martello)', isTime:false, targets:[['biceps',0.85],['forearms',1.0]] },
+  { name:'Pushdown tricipiti ai cavi', isTime:false, targets:[['triceps',1.0],['delts_ant',0.20]] },
+  { name:'French Press / Skullcrusher', isTime:false, targets:[['triceps',1.0],['forearms',0.25]] },
+  { name:'Squat con bilanciere', isTime:false, targets:[['quads',1.0],['glutes',0.80],['hamstrings',0.45],['adductors',0.50],['lower_back',0.45]] },
+  { name:'Leg Press 45° / Macchinario', isTime:false, targets:[['quads',1.0],['glutes',0.70],['hamstrings',0.40],['adductors',0.40]] },
+  { name:'Leg Extension Macchinario', isTime:false, targets:[['quads',1.0]] },
+  { name:'Leg Curl Macchinario', isTime:false, targets:[['hamstrings',1.0],['calves',0.25]] },
+  { name:'Hip Thrust con bilanciere / Macchinario', isTime:false, targets:[['glutes',1.0],['hamstrings',0.60],['quads',0.30]] },
+  { name:'Calf Raise Macchinario', isTime:false, targets:[['calves',1.0]] },
+  { name:'Plank', isTime:true, targets:[['abs',1.0],['obliques',0.65],['delts_ant',0.45],['glutes',0.35],['quads',0.25]] },
+  { name:'Side Plank', isTime:true, targets:[['obliques',1.0],['abs',0.60],['delts_lat',0.40],['glutes',0.35]] },
+  { name:'Wall Sit (Sedia al muro)', isTime:true, targets:[['quads',1.0],['glutes',0.65],['adductors',0.40],['abs',0.25]] },
+  { name:'Hollow Hold', isTime:true, targets:[['abs',1.0],['obliques',0.55],['quads',0.30]] },
+  { name:'Dead Hang (Sospensione sbarra)', isTime:true, targets:[['forearms',1.0],['lats',0.55],['traps',0.45]] },
+  { name:'Cable Crunch / Crunch Macchinario', isTime:false, targets:[['abs',1.0],['obliques',0.35]] }
+];
+
+let manualTimeMode = null; // null = auto in base al nome esercizio, true = forza tempo, false = forza ripetizioni
+
+function isTimeExerciseName(exName){
+  if (manualTimeMode !== null) return manualTimeMode;
+  const clean = (exName || '').trim();
+  const exact = EXERCISE_DB.find(x => x.name.toLowerCase() === clean.toLowerCase());
+  if (exact) return !!exact.isTime;
+  return /plank|hold|wall.?sit|dead.?hang|sospension|tempo|secondi|sec\b|isometr/i.test(clean);
+}
+
+function resolveExerciseTargets(exName){
+  const clean = (exName || '').trim();
+  const exact = EXERCISE_DB.find(x => x.name.toLowerCase() === clean.toLowerCase());
+  if (exact) return exact.targets;
+
+  const s = clean.toLowerCase();
+  const hit = [];
+  const add = (id, w) => { if (!hit.some(x => x[0] === id)) hit.push([id, w]); };
+
+  if (/side.?plank/.test(s)){ add('obliques',1.0); add('abs',0.60); add('delts_lat',0.40); add('glutes',0.35); }
+  else if (/plank/.test(s)){ add('abs',1.0); add('obliques',0.65); add('delts_ant',0.45); add('glutes',0.35); add('quads',0.25); }
+  if (/wall.?sit|sedia.?muro/.test(s)){ add('quads',1.0); add('glutes',0.65); add('adductors',0.40); }
+  if (/dead.?hang|sospension/.test(s)){ add('forearms',1.0); add('lats',0.55); add('traps',0.45); }
+  if (/hollow.?hold/.test(s)){ add('abs',1.0); add('obliques',0.55); add('quads',0.30); }
+  if (/panca|bench|chest|petto|croci|fly|push.?up|piegament/.test(s)){ add('chest',1.0); add('delts_ant',0.45); add('triceps',0.45); }
+  if (/military|lento|shoulder|spall|arnold|press/.test(s) && !/leg|panca/.test(s)){ add('delts_ant',1.0); add('delts_lat',0.55); add('triceps',0.50); }
+  if (/alzate|lateral/.test(s)){ add('delts_lat',1.0); add('traps',0.30); }
+  if (/posterior|rear|face.?pull/.test(s)){ add('delts_post',1.0); add('upper_back',0.55); }
+  if (/trazion|pull.?up|chin.?up|lat/.test(s)){ add('lats',1.0); add('upper_back',0.55); add('biceps',0.55); add('forearms',0.35); }
+  if (/remator|row|pulley/.test(s)){ add('upper_back',1.0); add('lats',0.75); add('biceps',0.45); add('delts_post',0.40); }
+  if (/stacco|deadlift|rdl|rumen/.test(s)){ add('lower_back',1.0); add('hamstrings',0.85); add('glutes',0.85); add('traps',0.50); add('forearms',0.45); }
+  if (/curl|bicipit|bicep/.test(s) && !/leg/.test(s)){ add('biceps',1.0); add('forearms',0.45); }
+  if (/tricipit|tricep|pushdown|french|skull|dip/.test(s)){ add('triceps',1.0); add('delts_ant',0.30); }
+  if (/avambracc|forearm|wrist|farmer/.test(s)){ add('forearms',1.0); add('traps',0.40); }
+  if (/squat|leg.?press|affond|lunge|leg.?ext|quad/.test(s)){ add('quads',1.0); add('glutes',0.70); add('hamstrings',0.40); add('adductors',0.40); }
+  if (/leg.?curl|femor|hamstring/.test(s)){ add('hamstrings',1.0); add('calves',0.25); }
+  if (/glute|hip.?thrust|ponte/.test(s)){ add('glutes',1.0); add('hamstrings',0.55); }
+  if (/polpacc|calf|calves/.test(s)){ add('calves',1.0); }
+  if (/addom|crunch|sit.?up|abs|core|rollout|leg.?raise/.test(s)){ add('abs',1.0); add('obliques',0.50); }
+  if (/obliqu|twist|woodchop/.test(s)){ add('obliques',1.0); add('abs',0.65); }
+
+  if (!hit.length){ add('abs',0.75); add('quads',0.65); add('chest',0.65); add('lats',0.65); }
+  return hit;
+}
 
 const $ = s => document.querySelector(s);
 
 let tab = 'home';
-let homeSub = 'bodygraph'; // bodygraph | leagues | gallery | analytics
-let mapMode = 'rank'; // rank | fatigue
-let selectedDistrictId = 'lower_chest';
-let openMacro = { Chest:true, Shoulders:false, Arms:false, Core:false, Back:false, Legs:false };
+let homeSub = 'bodygraph';
+let selectedMuscleId = 'biceps';
 let selectedOpponentId = null;
-let arenaSubTab = 'generale'; // generale | muscolo | esercizio
-let friendListTab = 'friends'; // friends | requests
+let arenaSubTab = 'generale';
+let friendListTab = 'friends';
 
 let chartFront = null, chartBack = null;
 let timerSec = 90, timerInterval = null;
@@ -225,9 +308,9 @@ function genCode(seedStr){
 let state = loadLocal();
 
 function loadLocal(){
-  const p = JSON.parse(localStorage.getItem('lr_v2_profile') || 'null') || {
-    nickname: 'ELIA.EXE',
-    code: genCode('ELIA-' + Math.random().toString(36).slice(2,6)),
+  const p = JSON.parse(localStorage.getItem('lr_v4_profile') || 'null') || {
+    nickname: 'TUCANO',
+    code: genCode('TUCANO-' + Math.random().toString(36).slice(2,6)),
     sex: 'male',
     age: 16,
     height: 176,
@@ -236,19 +319,21 @@ function loadLocal(){
     trainingYears: '0-1',
     shareDetails: true
   };
-  const logs = JSON.parse(localStorage.getItem('lr_v2_logs') || '[]');
-  const friends = JSON.parse(localStorage.getItem('lr_v2_friends') || '[]');
-  const incoming = JSON.parse(localStorage.getItem('lr_v2_incoming') || '[]');
-  const feed = JSON.parse(localStorage.getItem('lr_v2_feed') || '[]');
-  return { profile:p, logs, friends, incoming, feed };
+  const logs = JSON.parse(localStorage.getItem('lr_v4_logs') || '[]');
+  const maxLifts = JSON.parse(localStorage.getItem('lr_v4_maxlifts') || '{}');
+  const friends = JSON.parse(localStorage.getItem('lr_v4_friends') || '[]');
+  const incoming = JSON.parse(localStorage.getItem('lr_v4_incoming') || '[]');
+  const feed = JSON.parse(localStorage.getItem('lr_v4_feed') || '[]');
+  return { profile:p, logs, maxLifts, friends, incoming, feed };
 }
 
 function saveLocal(){
-  localStorage.setItem('lr_v2_profile', JSON.stringify(state.profile));
-  localStorage.setItem('lr_v2_logs', JSON.stringify(state.logs));
-  localStorage.setItem('lr_v2_friends', JSON.stringify(state.friends));
-  localStorage.setItem('lr_v2_incoming', JSON.stringify(state.incoming));
-  localStorage.setItem('lr_v2_feed', JSON.stringify(state.feed));
+  localStorage.setItem('lr_v4_profile', JSON.stringify(state.profile));
+  localStorage.setItem('lr_v4_logs', JSON.stringify(state.logs));
+  localStorage.setItem('lr_v4_maxlifts', JSON.stringify(state.maxLifts));
+  localStorage.setItem('lr_v4_friends', JSON.stringify(state.friends));
+  localStorage.setItem('lr_v4_incoming', JSON.stringify(state.incoming));
+  localStorage.setItem('lr_v4_feed', JSON.stringify(state.feed));
 }
 
 function toast(msg){
@@ -262,8 +347,32 @@ function toast(msg){
 function epley1RM(weight, reps){
   const w = Number(weight) || 0;
   const r = Math.max(1, Number(reps) || 1);
-  if (w <= 0) return 0;
+  if (w <= 0) return r * 1.5;
   return r === 1 ? w : w * (1 + r / 30);
+}
+
+function calcSetXpForMuscle(logEntry, mId){
+  const targets = Array.isArray(logEntry.targets) ? logEntry.targets : resolveExerciseTargets(logEntry.exerciseName || '');
+  const hit = targets.find(t => t[0] === mId);
+  if (!hit) return 0;
+
+  const pctWeight = Number(hit[1]) || 0;
+  const w = Math.max(0, Number(logEntry.weight) || 0);
+  const s = Math.max(1, Number(logEntry.sets) || 1);
+
+  if (logEntry.isTime || logEntry.seconds){
+    const sec = Math.max(1, Number(logEntry.seconds ?? logEntry.reps) || 30);
+    const loadBonus = 1 + Math.min(1.5, w / 50);
+    const timeStimulus = ((sec / 15) * 18) * loadBonus * (1 + Math.min(0.6, (s - 1) * 0.15));
+    return Math.round(timeStimulus * pctWeight);
+  }
+
+  const r = Math.max(1, Number(logEntry.reps) || 1);
+  const est1RM = epley1RM(w, r);
+  const repDensityMult = r === 1 ? 0.55 : Math.min(1.15, 0.72 + (r * 0.05));
+  const seriesMult = 1 + Math.min(0.6, (s - 1) * 0.15);
+  const rawStimulus = (est1RM * 0.55 + (w * r * s * 0.045) * repDensityMult) * seriesMult;
+  return Math.round(rawStimulus * pctWeight);
 }
 
 function getBw(){
@@ -272,55 +381,81 @@ function getBw(){
 }
 
 function getSexMult(){
-  if (state.profile.sex === 'female') return 1.25;
-  return 1.0;
+  return state.profile.sex === 'female' ? 1.25 : 1.0;
 }
 
-function districtScore(distId, logsArr = state.logs, bwVal = getBw(), sexMult = getSexMult()){
-  const d = DISTRICTS.find(x => x.id === distId);
-  if (!d) return 0;
-  let best1RM = 0;
-  let recentSets = 0;
-  const weekAgo = Date.now() - 7 * 864e5;
+function muscleScore(mId, logsArr = state.logs, maxLiftsObj = state.maxLifts, bwVal = getBw(), sexMult = getSexMult()){
+  const m = MUSCLES.find(x => x.id === mId);
+  if (!m) return 150;
+
+  let xpSum = 0;
+  let peakWeighted1RM = 0;
+
   logsArr.forEach(l => {
-    if (l.districtId === distId){
-      const orm = epley1RM(l.weight, l.reps);
-      if (orm > best1RM) best1RM = orm;
-      if (new Date(l.date).getTime() >= weekAgo) recentSets += Number(l.sets) || 0;
+    const targets = Array.isArray(l.targets) ? l.targets : resolveExerciseTargets(l.exerciseName || '');
+    const hit = targets.find(t => t[0] === mId);
+    if (hit){
+      const wFactor = Number(hit[1]) || 0;
+      if (l.isTime || l.seconds){
+        const sec = Math.max(1, Number(l.seconds ?? l.reps) || 30);
+        const equivStrength = (sec / 45) * (bwVal * 0.45) * wFactor;
+        if (equivStrength > peakWeighted1RM) peakWeighted1RM = equivStrength;
+      } else {
+        const orm = epley1RM(l.weight, l.reps) * wFactor;
+        if (orm > peakWeighted1RM) peakWeighted1RM = orm;
+      }
+      xpSum += calcSetXpForMuscle(l, mId);
     }
   });
-  if (best1RM <= 0) return 0;
-  const ratio = (best1RM / bwVal) * sexMult;
-  const basePts = Math.min(920, Math.round((ratio / d.refRatio) * 520));
-  const bonus = Math.min(80, recentSets * 6);
-  return Math.min(1000, basePts + bonus);
+
+  Object.values(maxLiftsObj || {}).forEach(ml => {
+    const kg = Number(ml.maxKg) || 0;
+    if (kg <= 0) return;
+    const targets = Array.isArray(ml.targets) ? ml.targets : resolveExerciseTargets(ml.name || '');
+    const hit = targets.find(t => t[0] === mId);
+    if (hit){
+      const wFactor = Number(hit[1]) || 0;
+      const weightedMax = kg * wFactor;
+      if (weightedMax * 0.65 > peakWeighted1RM) peakWeighted1RM = weightedMax * 0.65;
+      xpSum += Math.round(weightedMax * 0.8);
+    }
+  });
+
+  if (xpSum <= 0 && peakWeighted1RM <= 0) return 150;
+
+  const ratio = (peakWeighted1RM / bwVal) * sexMult;
+  const strengthPts = Math.round((ratio / m.refRatio) * 240);
+  const xpPts = Math.round(xpSum * 0.45);
+  return Math.min(1000, Math.max(150, 150 + strengthPts + xpPts));
 }
 
 function rankInfo(pts){
-  if (pts <= 0) return { name:'UNRANKED', tier:'', color:'#667487', min:0, max:149 };
-  const r = RANKS.find(x => pts >= x.min && pts <= x.max) || RANKS[RANKS.length - 1];
+  const val = Math.max(150, Number(pts) || 150);
+  const r = RANKS.find(x => val >= x.min && val <= x.max) || RANKS[1];
   const span = Math.max(1, r.max - r.min + 1);
-  const pos = Math.min(1, Math.max(0, (pts - r.min) / span));
+  const pos = Math.min(1, Math.max(0, (val - r.min) / span));
   const tier = pos < 0.34 ? 'III' : pos < 0.67 ? 'II' : 'I';
   return { ...r, tier };
 }
 
-function macroScore(macroKey, logsArr = state.logs){
-  const m = MACROS.find(x => x.key === macroKey);
-  if (!m) return 0;
-  const vals = m.ids.map(id => districtScore(id, logsArr));
-  return Math.round(vals.reduce((a,b)=>a+b,0) / Math.max(1, vals.length));
+function overallScore(logsArr = state.logs){
+  const vals = MUSCLES.map(m => muscleScore(m.id, logsArr));
+  return Math.round(vals.reduce((a,b)=>a+b,0) / MUSCLES.length);
 }
 
-function overallScore(logsArr = state.logs){
-  const vals = MACROS.map(m => macroScore(m.key, logsArr));
-  const active = vals.filter(v => v > 0);
-  if (!active.length) return 0;
-  return Math.round(vals.reduce((a,b)=>a+b,0) / MACROS.length);
+function radar6Scores(logsArr = state.logs){
+  const cats = ['Petto','Spalle','Braccia','Schiena','Addome','Gambe'];
+  return cats.map(c => {
+    const sub = MUSCLES.filter(m => m.cat === c).map(m => muscleScore(m.id, logsArr));
+    return Math.round(sub.reduce((a,b)=>a+b,0) / Math.max(1, sub.length));
+  });
 }
 
 function totalVolume(logsArr = state.logs){
-  return Math.round(logsArr.reduce((acc, l) => acc + (Number(l.weight)||0) * (Number(l.reps)||0) * (Number(l.sets)||0), 0));
+  return Math.round(logsArr.reduce((acc, l) => {
+    if (l.isTime || l.seconds) return acc + (Number(l.weight)||0) * (Number(l.sets)||1);
+    return acc + (Number(l.weight)||0) * (Number(l.reps)||0) * (Number(l.sets)||0);
+  }, 0));
 }
 
 function calcStreak(logsArr = state.logs){
@@ -336,73 +471,75 @@ function calcStreak(logsArr = state.logs){
   return streak || 1;
 }
 
-function mapMuscleDefToDistrict(def){
-  const s = ((def.id||'') + ' ' + (def.name||'') + ' ' + (def.group||'')).toLowerCase();
-  if (/pector|chest/.test(s)) return 'lower_chest';
-  if (/deltoid|shoulder/.test(s)) return 'shoulders_front';
-  if (/biceps/.test(s) && /femor|thigh|leg/.test(s)) return 'hamstrings';
-  if (/biceps|forearm|brachioradialis/.test(s)) return 'biceps';
+function classifySvgMuscle(def){
+  const id = (def.id || '').toLowerCase();
+  const name = (def.name || '').toLowerCase();
+  const s = id + ' ' + name;
+
+  if (/head|face|hair|skull|neck|hand|wrist|finger|palm|foot|feet|ankle|toe|heel|knee|patella|elbow|olecranon|joint|bone/.test(s)){
+    return null;
+  }
+  if (/hamstring|biceps.?femor|semitendinosus|semimembranosus/.test(s)) return 'hamstrings';
+  if (/quadriceps|rectus.?femor|vastus/.test(s)) return 'quads';
+  if (/adductor|gracilis|pectineus|sartorius/.test(s)) return 'adductors';
+  if (/glute/.test(s)) return 'glutes';
+  if (/gastrocnemius|soleus|tibialis|calf|calves/.test(s)) return 'calves';
+  if (/pector|chest/.test(s)) return 'chest';
+  if (/anterior.?deltoid|front.?deltoid/.test(s)) return 'delts_ant';
+  if (/posterior.?deltoid|rear.?deltoid/.test(s)) return 'delts_post';
+  if (/deltoid|shoulder/.test(s)) return 'delts_lat';
+  if (/biceps|brachialis|coracobrachialis/.test(s)) return 'biceps';
   if (/triceps/.test(s)) return 'triceps';
-  if (/abdominal|rectus|oblique|abs/.test(s)) return 'core_abs';
-  if (/latissimus|lats|trapezius|trap|rhomboid|infraspinatus|teres/.test(s)) return 'lats';
-  if (/erector|lumbar/.test(s)) return 'lower_back';
-  if (/quadriceps|vastus|adductor/.test(s)) return 'quads';
-  if (/hamstring|glute|gastrocnemius|soleus|calf/.test(s)) return 'hamstrings';
-  return 'lower_chest';
+  if (/forearm|brachioradialis|flexor|extensor|pronator|supinator/.test(s)) return 'forearms';
+  if (/oblique|serratus/.test(s)) return 'obliques';
+  if (/abdomin|rectus.?abdominis|abs|core/.test(s)) return 'abs';
+  if (/trapezius|trap/.test(s)) return 'traps';
+  if (/latissimus|lats/.test(s)) return 'lats';
+  if (/erector|lumbar|multifidus/.test(s)) return 'lower_back';
+  if (/rhomboid|infraspinatus|teres|upper.?back/.test(s)) return 'upper_back';
+  return null;
 }
 
-function getRecentFatigue(){
-  const map = {};
-  const since = Date.now() - 7 * 864e5;
-  state.logs.forEach(l => {
-    if (new Date(l.date).getTime() >= since && l.districtId){
-      map[l.districtId] = (map[l.districtId] || 0) + (Number(l.sets) || 0);
-    }
-  });
-  return map;
-}
-
-function bodyStateForLib(){
+function buildLibState(){
   const out = {};
-  const fatigue = getRecentFatigue();
   const defs = window.BodyMuscles?.MUSCLE_MAP || [];
   defs.forEach(d => {
-    const distId = mapMuscleDefToDistrict(d);
-    const pts = districtScore(distId);
+    const mId = classifySvgMuscle(d);
+    if (!mId){
+      out[d.id] = { intensity: 0, selected: false, color: '#363e4a' };
+      return;
+    }
+    const pts = muscleScore(mId);
     const r = rankInfo(pts);
-    const sets = fatigue[distId] || 0;
-    const isSelected = distId === selectedDistrictId;
-    const intensity = mapMode === 'rank'
-      ? Math.max(1, Math.min(10, Math.round(pts / 100)))
-      : (sets >= 5 ? 9 : sets > 0 ? 4 : 0);
     out[d.id] = {
-      intensity,
-      selected: isSelected,
-      color: mapMode === 'rank' ? r.color : (sets >= 5 ? '#f04452' : sets > 0 ? '#28b8d2' : '#667487')
+      intensity: Math.max(1, Math.min(10, Math.round(pts / 100))),
+      selected: mId === selectedMuscleId,
+      color: r.color
     };
   });
   return out;
 }
 
-function paintSvgColors(){
-  const fatigue = getRecentFatigue();
+function paintSvg(){
   const defs = window.BodyMuscles?.MUSCLE_MAP || [];
   document.querySelectorAll('.maphost').forEach(host => {
     host.querySelectorAll('path.body-chart-muscle').forEach(path => {
       const title = path.querySelector('title')?.textContent || '';
       const def = defs.find(d => d.name === title || d.id === path.dataset.muscleId);
       if (!def) return;
-      const distId = mapMuscleDefToDistrict(def);
-      let fill = '#667487';
-      if (mapMode === 'rank'){
-        fill = rankInfo(districtScore(distId)).color;
-      } else {
-        const s = fatigue[distId] || 0;
-        fill = s >= 5 ? '#f04452' : s > 0 ? '#28b8d2' : '#667487';
+      const mId = classifySvgMuscle(def);
+      if (!mId){
+        path.dataset.lrDisabled = 'true';
+        path.dataset.lrSelected = 'false';
+        path.style.fill = '#363e4a';
+        path.setAttribute('fill', '#363e4a');
+        return;
       }
-      path.style.fill = fill;
-      path.setAttribute('fill', fill);
-      path.dataset.lrSelected = String(distId === selectedDistrictId);
+      const r = rankInfo(muscleScore(mId));
+      path.dataset.lrDisabled = 'false';
+      path.dataset.lrSelected = String(mId === selectedMuscleId);
+      path.style.fill = r.color;
+      path.setAttribute('fill', r.color);
     });
   });
 }
@@ -411,7 +548,7 @@ function mountBodyCharts(){
   if (!window.BodyMuscles){
     ['#chartFront','#chartBack'].forEach(sel => {
       const el = $(sel);
-      if (el) el.innerHTML = '<div class="empty">Caricamento libreria anatomica...</div>';
+      if (el) el.innerHTML = '<div class="empty">Caricamento modello...</div>';
     });
     return;
   }
@@ -422,61 +559,83 @@ function mountBodyCharts(){
   const bHost = $('#chartBack');
   if (!fHost || !bHost) return;
 
-  const onClick = (id) => {
+  const handleClick = (id) => {
     const def = (window.BodyMuscles?.MUSCLE_MAP || []).find(x => x.id === id);
     if (!def) return;
-    const distId = mapMuscleDefToDistrict(def);
-    selectedDistrictId = distId;
-    const d = DISTRICTS.find(x => x.id === distId);
-    if (d) openMacro[d.cat] = true;
-    chartFront?.update({ bodyState: bodyStateForLib() });
-    chartBack?.update({ bodyState: bodyStateForLib() });
-    paintSvgColors();
+    const mId = classifySvgMuscle(def);
+    if (!mId) return;
+    selectedMuscleId = mId;
     render();
   };
 
   chartFront = new BodyMuscles.BodyChart(fHost, {
     view: BodyMuscles.ViewSide.FRONT,
-    bodyState: bodyStateForLib(),
+    bodyState: buildLibState(),
     enableTransitions: true,
-    onMuscleClick: onClick
+    onMuscleClick: handleClick
   });
   chartBack = new BodyMuscles.BodyChart(bHost, {
     view: BodyMuscles.ViewSide.BACK,
-    bodyState: bodyStateForLib(),
+    bodyState: buildLibState(),
     enableTransitions: true,
-    onMuscleClick: onClick
+    onMuscleClick: handleClick
   });
 
-  setTimeout(paintSvgColors, 60);
-  setTimeout(paintSvgColors, 250);
+  setTimeout(paintSvg, 50);
+  setTimeout(paintSvg, 220);
 }
 
-function nextTargetInfo(distId){
-  const d = DISTRICTS.find(x => x.id === distId) || DISTRICTS[0];
-  const pts = districtScore(d.id);
-  const nextMilestone = pts < 150 ? 150 : pts < 300 ? 300 : pts < 450 ? 450 : pts < 600 ? 600 : pts < 750 ? 750 : pts < 850 ? 850 : 950;
-  const targetRatio = (nextMilestone / 520) * d.refRatio;
-  const target1RM = (targetRatio * getBw()) / getSexMult();
-  const reps = 5;
-  const kgFor5 = Math.max(5, Math.round((target1RM / (1 + reps / 30)) * 2) / 2);
-  const pct = Math.min(100, Math.round((pts / nextMilestone) * 100));
-  return { d, pts, nextMilestone, kgFor5, reps, pct };
+function emblemSvg(rank){
+  const c = rank.color, s = rank.stroke, g = rank.gem, w = rank.wings;
+  const wingLeft = w === 0 ? '' : w === 1
+    ? `<polygon points="14,22 6,25 14,29" fill="${c}" opacity=".85"/>`
+    : w === 2
+    ? `<polygon points="14,17 4,15 9,23 14,23" fill="${c}"/><polygon points="14,24 6,25 14,30" fill="${c}" opacity=".8"/>`
+    : w === 3
+    ? `<polygon points="15,15 3,11 7,21 14,21" fill="${c}"/><polygon points="14,22 4,23 9,29 14,28" fill="${c}" opacity=".85"/><path d="M16,12 L13,6" stroke="${c}" stroke-width="1.6" stroke-linecap="round"/>`
+    : `<polygon points="15,14 2,9 6,20 14,20" fill="${c}"/><polygon points="14,21 3,23 8,30 14,29" fill="${c}" opacity=".9"/><line x1="8" y1="36" x2="36" y2="8" stroke="#ffe866" stroke-width="1.6" stroke-linecap="round"/>`;
+
+  const wingRight = w === 0 ? '' : w === 1
+    ? `<polygon points="34,22 42,25 34,29" fill="${c}" opacity=".85"/>`
+    : w === 2
+    ? `<polygon points="34,17 44,15 39,23 34,23" fill="${c}"/><polygon points="34,24 42,25 34,30" fill="${c}" opacity=".8"/>`
+    : w === 3
+    ? `<polygon points="33,15 45,11 41,21 34,21" fill="${c}"/><polygon points="34,22 44,23 39,29 34,28" fill="${c}" opacity=".85"/><path d="M32,12 L35,6" stroke="${c}" stroke-width="1.6" stroke-linecap="round"/>`
+    : `<polygon points="33,14 46,9 42,20 34,20" fill="${c}"/><polygon points="34,21 45,23 40,30 34,29" fill="${c}" opacity=".9"/>`;
+
+  const centerSymbol = rank.id === 'wood'
+    ? `<path d="M24,18 L24,30 M24,22 L27,19 M24,25 L21,22" stroke="#3b1d06" stroke-width="1.8" stroke-linecap="round"/>`
+    : rank.id === 'gold'
+    ? `<polygon points="24,29 19,20 29,20" fill="none" stroke="${s}" stroke-width="1.8"/>`
+    : `<polygon points="24,17 29,24 24,31 19,24" fill="${g}" opacity=".9"/>`;
+
+  return `
+    <svg viewBox="0 0 48 48">
+      ${wingLeft}
+      ${wingRight}
+      <polygon points="24,9 35,15.5 35,32.5 24,39 13,32.5 13,15.5" fill="${c}" stroke="${s}" stroke-width="2.2"/>
+      <polygon points="24,13 31.5,17.5 31.5,30.5 24,35 16.5,30.5 16.5,17.5" fill="none" stroke="#ffffff44" stroke-width="1"/>
+      ${centerSymbol}
+    </svg>
+  `;
+}
+
+function nextTargetInfo(mId){
+  const m = MUSCLES.find(x => x.id === mId) || MUSCLES[0];
+  const pts = muscleScore(m.id);
+  const currR = rankInfo(pts);
+  const nextR = RANKS.find(r => r.min > pts) || RANKS[RANKS.length - 1];
+  const nextMilestone = nextR.min > pts ? nextR.min : 1000;
+  const ptsMissing = Math.max(0, nextMilestone - pts);
+  const pct = Math.min(100, Math.round(((pts - currR.min) / Math.max(1, nextMilestone - currR.min)) * 100));
+  return { m, pts, currR, nextR, nextMilestone, ptsMissing, pct };
 }
 
 function viewBodygraph(){
-  const proj = nextTargetInfo(selectedDistrictId);
-  const r = rankInfo(proj.pts);
-  const legendHtml = mapMode === 'rank'
-    ? `<span><i class="dot" style="background:#667487"></i>Unranked</span>
-       <span><i class="dot" style="background:#cd7f32"></i>Bronze</span>
-       <span><i class="dot" style="background:#cbd5e1"></i>Silver</span>
-       <span><i class="dot" style="background:#f2c65d"></i>Gold</span>
-       <span><i class="dot" style="background:#28b8d2"></i>Platinum</span>
-       <span><i class="dot" style="background:#3b82f6"></i>Diamond</span>`
-    : `<span><i class="dot" style="background:#667487"></i>Riposo</span>
-       <span><i class="dot" style="background:#28b8d2"></i>Allenato (7g)</span>
-       <span><i class="dot" style="background:#f04452"></i>Volume alto (7g)</span>`;
+  const info = nextTargetInfo(selectedMuscleId);
+  const r = info.currR;
+  const rowTop = RANKS.slice(0, 5);
+  const rowBot = RANKS.slice(5);
 
   return `
     <div class="card">
@@ -485,10 +644,7 @@ function viewBodygraph(){
           <div class="eyebrow">MUSCLE INTELLIGENCE</div>
           <div class="heading">Bodygraph / Rank Map</div>
         </div>
-        <div class="seg">
-          <button data-mapmode="rank" class="${mapMode==='rank'?'active':''}">RANK</button>
-          <button data-mapmode="fatigue" class="${mapMode==='fatigue'?'active':''}">FATIGUE</button>
-        </div>
+        <span class="badge" style="color:${r.color};border-color:${r.color}66;background:${r.color}18">${r.name} ${r.tier}</span>
       </div>
 
       <div class="mapgrid">
@@ -502,100 +658,62 @@ function viewBodygraph(){
         </div>
       </div>
 
-      <div class="legend">${legendHtml}</div>
+      <div class="rankbox">
+        <div class="rankrow5">
+          ${rowTop.map(rk => `
+            <div class="rankitem ${rk.id === r.id ? 'current' : ''}">
+              ${emblemSvg(rk)}
+              <span style="color:${rk.color}">${rk.name}</span>
+            </div>
+          `).join('')}
+        </div>
+        <div class="rankrow4">
+          ${rowBot.map(rk => `
+            <div class="rankitem ${rk.id === r.id ? 'current' : ''}">
+              ${emblemSvg(rk)}
+              <span style="color:${rk.color}">${rk.name}</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
     </div>
 
     <div class="card hi">
       <div class="between">
         <div>
-          <div class="eyebrow">SELECTED DISTRICT · ${proj.d.cat.toUpperCase()}</div>
-          <div class="heading" style="margin-top:2px">${proj.d.name} <span class="sub">(${proj.d.it})</span></div>
+          <div class="eyebrow">MUSCOLO SELEZIONATO · ${info.m.cat.toUpperCase()}</div>
+          <div class="heading" style="margin-top:2px">${info.m.name} <span class="sub">(${info.m.en})</span></div>
         </div>
         <span class="badge" style="color:${r.color};border-color:${r.color}66;background:${r.color}18">${r.name} ${r.tier}</span>
       </div>
-      <div class="sub" style="margin-top:4px">${proj.pts} / 1000 pts · Esercizio chiave: <b>${proj.d.exName}</b></div>
+      <div class="sub" style="margin-top:4px">${info.pts} / 1000 pts · Riferimento: <b>${info.m.keyEx}</b></div>
 
       <div style="margin-top:14px">
         <div class="between">
-          <div class="heading" style="font-size:15px">Cosa serve per il prossimo grado?</div>
-          <span class="badge" style="color:var(--lime);border-color:#c7ff4355">Target ${proj.nextMilestone} pts</span>
+          <div class="heading" style="font-size:15px">Prossimo grado: <span style="color:${info.nextR.color}">${info.nextR.name}</span></div>
+          <span class="badge" style="color:var(--lime);border-color:#c7ff4355">Mancano ${info.ptsMissing} pts</span>
         </div>
-        <div class="progbar"><i style="width:${proj.pct}%"></i></div>
+        <div class="progbar"><i style="width:${info.pct}%"></i></div>
         <div class="between" style="font-size:10px;color:#9aa8b8">
-          <span>${proj.pts} pts</span>
-          <b style="color:var(--lime)">${proj.nextMilestone} pts target</b>
-        </div>
-        <div class="targetbox between">
-          <div>
-            <div class="eyebrow" style="color:var(--lime)">TARGET STIMATO · ${proj.d.exName.toUpperCase()}</div>
-            <div style="font-size:16px;font-weight:900;margin-top:3px">${proj.kgFor5} kg × ${proj.reps} reps</div>
-          </div>
-          <div style="text-align:right">
-            <div class="eyebrow">SCORE ATTUALE</div>
-            <div style="font-size:20px;font-weight:900;color:var(--lime)">${proj.pts}</div>
-          </div>
+          <span>${info.pts} pts</span>
+          <b style="color:var(--lime)">Soglia ${info.nextMilestone} pts</b>
         </div>
       </div>
     </div>
-
-    <div class="section">Muscle Rankings <span class="sub" style="float:right;font-weight:700">6 CATEGORIES</span></div>
-    ${MACROS.map(m => {
-      const mPts = macroScore(m.key);
-      const mr = rankInfo(mPts);
-      const isOpen = !!openMacro[m.key];
-      return `
-        <div class="catcard">
-          <button class="cathead" data-toggle-macro="${m.key}">
-            <div class="row">
-              <span class="badge" style="color:${mr.color};border-color:${mr.color}66;background:${mr.color}18">${mr.name[0]||'U'}</span>
-              <div>
-                <b style="font-size:13px">${m.key} <span class="badge" style="color:${mr.color};border-color:${mr.color}55;margin-left:6px">${mr.name} ${mr.tier}</span></b>
-                <div class="sub">${m.it} · ${mPts} / 1000 pts</div>
-              </div>
-            </div>
-            <span style="color:#8ea0b3;font-size:12px">${isOpen ? '▲' : '▼'}</span>
-          </button>
-          <div class="catbody ${isOpen ? '' : 'hide'}">
-            ${m.ids.map(id => {
-              const subD = DISTRICTS.find(x => x.id === id);
-              const sPts = districtScore(id);
-              const sr = rankInfo(sPts);
-              return `
-                <div class="subrow ${selectedDistrictId===id?'active':''}" data-pick-district="${id}">
-                  <div>
-                    <b style="font-size:12px">${subD.name}</b>
-                    <div class="sub">${subD.it} · ${sPts} pts</div>
-                  </div>
-                  <span class="badge" style="color:${sr.color};border-color:${sr.color}55">${sr.name} ${sr.tier}</span>
-                </div>
-              `;
-            }).join('')}
-          </div>
-        </div>
-      `;
-    }).join('')}
   `;
 }
 
 function viewLeagues(){
   const avg = overallScore();
-  const xpSeason = state.logs.length * 140 + avg * 3;
+  const xpSeason = state.logs.length * 140 + avg * 2;
   const pct = Math.min(100, Math.round((xpSeason / 5000) * 100));
-  const circuits = [
-    ['Bronze', '150–299', '#cd7f32'],
-    ['Silver', '300–449', '#cbd5e1'],
-    ['Gold', '450–599', '#f2c65d'],
-    ['Platinum', '600–749', '#28b8d2'],
-    ['Diamond', '750–849', '#3b82f6'],
-    ['Champion', '850–1000', '#a855f7']
-  ];
   return `
     <div class="card">
       <div class="between">
         <div>
           <div class="eyebrow">SEASON · LIVE</div>
           <div class="heading">Neon League</div>
-          <div class="sub" style="margin-top:4px">Accumula punti, sali di divisione e conquista la vetta della tua crew.</div>
+          <div class="sub" style="margin-top:4px">Accumula XP proporzionale sui macchinari e sui tempi per far salire ogni singolo muscolo.</div>
         </div>
         <div style="font-size:28px">🏆</div>
       </div>
@@ -610,11 +728,11 @@ function viewLeagues(){
 
     <div class="card">
       <div class="heading" style="font-size:16px;margin-bottom:8px">League circuits</div>
-      ${circuits.map(([name, range, col]) => `
+      ${RANKS.map(rk => `
         <div class="listrow">
-          <div class="grow"><b>${name}</b></div>
-          <span class="sub" style="font-weight:800">${range}</span>
-          <i class="dot" style="background:${col};margin-left:6px"></i>
+          <div style="width:30px;height:30px">${emblemSvg(rk)}</div>
+          <div class="grow"><b style="color:${rk.color}">${rk.name}</b></div>
+          <span class="sub" style="font-weight:800">${rk.min}–${rk.max} pts</span>
         </div>
       `).join('')}
     </div>
@@ -631,7 +749,7 @@ function viewGallery(){
     { icon:'🎯', title:'Rank Hunter', desc:'Supera 500 punti medi', ok: avg >= 500 },
     { icon:'⚡', title:'Iron Volume', desc:'50.000 kg sollevati totali', ok: vol >= 50000 },
     { icon:'🛡️', title:'Arena Ready', desc:'Collega almeno 3 amici', ok: state.friends.length >= 3 },
-    { icon:'👑', title:'Olympian Mindset', desc:'Raggiungi 850+ punti medi', ok: avg >= 850 }
+    { icon:'👑', title:'Olympian Mindset', desc:'Raggiungi 950+ punti medi', ok: avg >= 950 }
   ];
   const unlocked = achs.filter(a => a.ok).length;
   return `
@@ -657,21 +775,24 @@ function viewGallery(){
 function viewAnalytics(){
   const vol = totalVolume();
   const avg = overallScore();
-  const rows = MACROS.map(m => ({ label: m.it, pts: macroScore(m.key), r: rankInfo(macroScore(m.key)) })).sort((a,b)=>b.pts-a.pts);
+  const cats = ['Petto','Spalle','Braccia','Schiena','Addome','Gambe'];
+  const scores = radar6Scores();
   return `
     <div class="grid3">
       <div class="stat"><small>SESSIONI</small><b>${state.logs.length}</b></div>
       <div class="stat"><small>VOLUME KG</small><b>${vol.toLocaleString('it')}</b></div>
       <div class="stat"><small>SCORE MEDIO</small><b>${avg}</b></div>
     </div>
-    <div class="section">Rank per macro-gruppo</div>
+    <div class="section">Media Rank per area</div>
     <div class="card">
-      ${rows.map(item => `
-        <div class="listrow">
-          <div class="grow"><b>${item.label}</b><small>${item.pts} / 1000 pts</small></div>
-          <span class="badge" style="color:${item.r.color};border-color:${item.r.color}55">${item.r.name} ${item.r.tier}</span>
-        </div>
-      `).join('')}
+      ${cats.map((c, idx) => {
+        const pts = scores[idx];
+        const r = rankInfo(pts);
+        return `<div class="listrow">
+          <div class="grow"><b>${c}</b><small>${pts} / 1000 pts</small></div>
+          <span class="badge" style="color:${r.color};border-color:${r.color}55">${r.name} ${r.tier}</span>
+        </div>`;
+      }).join('')}
     </div>
   `;
 }
@@ -694,38 +815,112 @@ function viewHome(){
   `;
 }
 
+function renderTargetPreview(exName, wVal = 60, rOrSecVal = 8, sVal = 3, timeMode = false){
+  const targets = resolveExerciseTargets(exName);
+  const sampleLog = {
+    exerciseName: exName,
+    targets,
+    weight: wVal,
+    reps: timeMode ? 1 : rOrSecVal,
+    seconds: timeMode ? rOrSecVal : 0,
+    isTime: timeMode,
+    sets: sVal
+  };
+  return targets.map(([mId, w]) => {
+    const m = MUSCLES.find(x => x.id === mId);
+    const pct = Math.round(w * 100);
+    const xp = calcSetXpForMuscle(sampleLog, mId);
+    return `<span class="mtag xp">${m ? m.name : mId} · ${pct}% (+${xp} XP)</span>`;
+  }).join('');
+}
+
 function viewTrain(){
   const grouped = {};
   state.logs.slice().reverse().forEach(l => {
     const dayKey = new Date(l.date).toLocaleDateString('it-IT', { day:'2-digit', month:'short' });
     if (!grouped[dayKey]) grouped[dayKey] = { items:[], kg:0 };
     grouped[dayKey].items.push(l);
-    grouped[dayKey].kg += (Number(l.weight)||0) * (Number(l.reps)||0) * (Number(l.sets)||0);
+    if (!(l.isTime || l.seconds)){
+      grouped[dayKey].kg += (Number(l.weight)||0) * (Number(l.reps)||0) * (Number(l.sets)||0);
+    }
   });
 
   const tMin = String(Math.floor(timerSec / 60)).padStart(2,'0');
   const tSec = String(timerSec % 60).padStart(2,'0');
+  const defaultEx = EXERCISE_DB[0].name;
+  const timeMode = isTimeExerciseName(defaultEx);
+  const maxList = Object.values(state.maxLifts || {});
 
   return `
     <div class="between">
       <div>
         <div class="eyebrow">WORKOUT TRACKER</div>
-        <div class="heading">Registra sessione</div>
+        <div class="heading">Registra sessione & Massimali</div>
       </div>
-      <span class="badge" style="color:var(--lime);border-color:#c7ff4355">LIVE SYNC</span>
+      <span class="badge" style="color:var(--lime);border-color:#c7ff4355">XP PROPORZIONALE</span>
     </div>
 
     <div class="card" style="margin-top:12px">
-      <label class="field">Distretto / Esercizio</label>
-      <select class="select" id="exSelect">
-        ${DISTRICTS.map(d => `<option value="${d.id}" ${d.id===selectedDistrictId?'selected':''}>${d.exName} · ${d.name} (${d.it})</option>`).join('')}
-      </select>
-      <div class="grid3">
-        <div><label class="field">Carico (kg)</label><input id="wInput" class="input" type="number" min="0" step=".5" value="60"></div>
-        <div><label class="field">Ripetizioni</label><input id="rInput" class="input" type="number" min="1" value="8"></div>
-        <div><label class="field">Serie</label><input id="sInput" class="input" type="number" min="1" value="3"></div>
+      <div class="between">
+        <label class="field" style="margin:0">Esercizio, macchinario o tempo</label>
+        <div class="seg" id="metricModeSeg">
+          <button type="button" data-metricmode="reps" class="${!timeMode?'active':''}">REPS</button>
+          <button type="button" data-metricmode="time" class="${timeMode?'active':''}">TEMPO (SEC)</button>
+        </div>
       </div>
-      <button class="btn full" data-action="saveWorkout">SALVA SERIE & AGGIORNA RANK</button>
+      <input id="exInput" class="input" style="margin-top:8px" list="exerciseList" value="${defaultEx}" placeholder="Scrivi o scegli es. Panca piana, Plank, Wall sit...">
+      <datalist id="exerciseList">
+        ${EXERCISE_DB.map(e => `<option value="${e.name}"></option>`).join('')}
+      </datalist>
+
+      <div class="eyebrow" style="margin-top:10px">RIPARTIZIONE PERCENTUALE & XP STIMATA</div>
+      <div class="tagrow" id="exPreviewTags">${renderTargetPreview(defaultEx, 60, 8, 3, timeMode)}</div>
+
+      <div class="grid3">
+        <div>
+          <label class="field" id="wLabel">${timeMode ? 'Zavorra (kg)' : 'Carico (kg)'}</label>
+          <input id="wInput" class="input" type="number" min="0" step=".5" value="${timeMode ? 0 : 60}">
+        </div>
+        <div>
+          <label class="field" id="rLabel">${timeMode ? 'Tempo (secondi)' : 'Ripetizioni'}</label>
+          <input id="rInput" class="input" type="number" min="1" value="${timeMode ? 60 : 8}">
+        </div>
+        <div>
+          <label class="field">Serie</label>
+          <input id="sInput" class="input" type="number" min="1" value="3">
+        </div>
+      </div>
+      <div class="sub" style="margin-top:6px">Su esercizi come <b>Plank</b> imposti i secondi di tenuta (e l'eventuale zavorra); su carichi a ripetizioni il volume/XP cresce in modo realistico rispetto al solo massimale.</div>
+      <button class="btn full" data-action="saveWorkout">SALVA SERIE & DISTRIBUISCI XP</button>
+    </div>
+
+    <div class="card hi">
+      <div class="eyebrow">MASSIMALE PER MACCHINARIO (1RM)</div>
+      <div class="heading" style="font-size:15px">Registra massimale su qualsiasi macchinario</div>
+      <div class="sub" style="margin-top:2px">Il massimale (1 rep) pesa in modo realistico rispetto alle ripetizioni e viene ripartito sui muscoli usati.</div>
+      <div class="grid2" style="margin-top:6px">
+        <div>
+          <label class="field">Macchinario / Esercizio</label>
+          <input id="maxExInput" class="input" list="exerciseList" placeholder="Es. Chest Press, Leg Press, Panca piana...">
+        </div>
+        <div>
+          <label class="field">Massimale 1RM (kg)</label>
+          <input id="maxKgInput" class="input" type="number" min="1" step=".5" placeholder="Es. 100">
+        </div>
+      </div>
+      <button class="btn full" data-action="saveMaxLift">SALVA MASSIMALE MACCHINARIO</button>
+
+      ${maxList.length ? `
+        <div style="margin-top:12px">
+          ${maxList.map(ml => {
+            const tgs = (ml.targets || []).map(([id, w]) => `${MUSCLES.find(m=>m.id===id)?.name || id} ${Math.round(w*100)}%`).join(' · ');
+            return `<div class="listrow">
+              <div class="grow"><b>${ml.name}</b><small>${tgs}</small></div>
+              <span class="badge" style="color:var(--lime);border-color:#c7ff4355">1RM ${ml.maxKg} kg</span>
+            </div>`;
+          }).join('')}
+        </div>
+      ` : ''}
     </div>
 
     <div class="card">
@@ -747,26 +942,72 @@ function viewTrain(){
         <div class="between" style="margin-bottom:8px">
           <div>
             <b style="font-size:13px">${day}</b>
-            <div class="sub">${g.items.length} serie registrate</div>
+            <div class="sub">${g.items.length} esercizi registrati</div>
           </div>
           <span class="badge" style="color:var(--lime);border-color:#c7ff4344">${Math.round(g.kg).toLocaleString('it')} kg</span>
         </div>
         ${g.items.map(item => {
-          const dist = DISTRICTS.find(x => x.id === item.districtId);
+          const tgs = Array.isArray(item.targets) ? item.targets : resolveExerciseTargets(item.exerciseName || '');
+          const labels = tgs.map(([id, w]) => {
+            const mName = MUSCLES.find(m=>m.id===id)?.name || id;
+            const xp = calcSetXpForMuscle(item, id);
+            return `${mName} (${Math.round(w*100)}% · +${xp} XP)`;
+          }).join(' · ');
+          const perfText = (item.isTime || item.seconds)
+            ? `${item.sets} × ${item.seconds ?? item.reps} sec${Number(item.weight)>0 ? ` (+${item.weight} kg)` : ''}`
+            : `${item.sets} × ${item.reps} · ${item.weight} kg`;
           return `<div class="listrow">
-            <div class="grow"><b>${dist ? dist.exName : item.districtId}</b><small>${item.sets} × ${item.reps} · ${dist ? dist.name : ''}</small></div>
-            <b>${item.weight} kg</b>
+            <div class="grow">
+              <b>${item.exerciseName || 'Esercizio'}</b>
+              <small>${labels}</small>
+            </div>
+            <b style="white-space:nowrap">${perfText}</b>
           </div>`;
         }).join('')}
       </div>
-    `).join('') : '<div class="card empty">Nessuna sessione registrata. Inserisci la tua prima serie qui sopra per sbloccare i Rank sulla mappa anatomica.</div>'}
+    `).join('') : '<div class="card empty">Nessuna sessione registrata. Tutti i muscoli partono da <b>Bronze</b>: inserisci una serie, un tempo o un massimale qui sopra per farli salire di grado.</div>'}
   `;
 }
 
+function syncTrainMetricUI(){
+  const exName = ($('#exInput')?.value || '').trim();
+  const timeMode = isTimeExerciseName(exName);
+  const wLabel = $('#wLabel');
+  const rLabel = $('#rLabel');
+  const rInput = $('#rInput');
+  const wInput = $('#wInput');
+  const seg = $('#metricModeSeg');
+
+  if (wLabel) wLabel.textContent = timeMode ? 'Zavorra (kg)' : 'Carico (kg)';
+  if (rLabel) rLabel.textContent = timeMode ? 'Tempo (secondi)' : 'Ripetizioni';
+  if (rInput && document.activeElement !== rInput){
+    const cur = Number(rInput.value);
+    if (timeMode && (!cur || cur < 15)) rInput.value = 60;
+    else if (!timeMode && cur >= 20) rInput.value = 8;
+  }
+  if (wInput && document.activeElement !== wInput && timeMode && Number(wInput.value) === 60){
+    wInput.value = 0;
+  }
+  if (seg){
+    seg.querySelectorAll('button').forEach(btn => {
+      const isTimeBtn = btn.dataset.metricmode === 'time';
+      btn.classList.toggle('active', isTimeBtn === timeMode);
+    });
+  }
+  const box = $('#exPreviewTags');
+  if (box){
+    box.innerHTML = renderTargetPreview(
+      exName,
+      Number($('#wInput')?.value || 0),
+      Number($('#rInput')?.value || (timeMode ? 60 : 8)),
+      Number($('#sInput')?.value || 3),
+      timeMode
+    );
+  }
+}
+
 function buildRadarSvg(youVals, oppVals, oppName){
-  // 6 axes: Petto, Spalle, Braccia, Schiena, Addome, Gambe
-  const cx = 150, cy = 120, maxR = 82;
-  const n = 6;
+  const cx = 150, cy = 120, maxR = 82, n = 6;
   const angle = i => -Math.PI / 2 + (i * 2 * Math.PI) / n;
   const pt = (val, i) => {
     const r = Math.max(0.08, Math.min(1, (val || 0) / 1000)) * maxR;
@@ -799,31 +1040,27 @@ function buildRadarSvg(youVals, oppVals, oppName){
       <polygon points="${poly(oppVals)}" fill="#28b8d233" stroke="#28b8d2" stroke-width="2"/>
       <polygon points="${poly(youVals)}" fill="#c7ff4338" stroke="#c7ff43" stroke-width="2.2"/>
     </svg>
-    <div class="legend">
-      <span><i class="dot" style="background:#c7ff43"></i>YOU</span>
-      <span><i class="dot" style="background:#28b8d2"></i>${oppName || 'OPPONENT'}</span>
-    </div>
   `;
 }
 
 function viewArena(){
   const myPts = overallScore();
   const myLv = String(Math.max(1, Math.floor(state.logs.length / 3) + 1)).padStart(2,'0');
+  const myRadar = radar6Scores();
   const competitors = [
-    { uid:'me', nick: state.profile.nickname || 'ELIA.EXE', code: state.profile.code, lv: myLv, pts: myPts, isMe: true, macros: MACROS.map(m => macroScore(m.key)) },
+    { uid:'me', nick: state.profile.nickname || 'TUCANO', code: state.profile.code, lv: myLv, pts: myPts, isMe: true, macros: myRadar },
     ...state.friends.map(f => ({
       uid: f.uid,
       nick: f.nickname || 'ATLETA',
       code: f.code || 'LFT-0000',
       lv: f.level || '01',
-      pts: Number(f.score) || 0,
+      pts: Number(f.score) || 150,
       isMe: false,
-      macros: Array.isArray(f.macros) && f.macros.length === 6 ? f.macros : [0,0,0,0,0,0]
+      macros: Array.isArray(f.macros) && f.macros.length === 6 ? f.macros : [150,150,150,150,150,150]
     }))
   ].sort((a,b) => b.pts - a.pts);
 
   const opp = competitors.find(c => !c.isMe && c.uid === selectedOpponentId) || competitors.find(c => !c.isMe) || null;
-  const myMacros = MACROS.map(m => macroScore(m.key));
 
   return `
     <div class="between">
@@ -876,7 +1113,7 @@ function viewArena(){
             <div style="font-size:11px;font-weight:900;color:var(--cyan);margin-top:4px">${opp.pts} PTS</div>
           </div>
         </div>
-        ${buildRadarSvg(myMacros, opp.macros, opp.nick)}
+        ${buildRadarSvg(myRadar, opp.macros, opp.nick)}
       ` : `<div class="empty">Aggiungi un amico tramite codice <b>LFT-XXXX</b> qui sotto per confrontare le statistiche in 1v1.</div>`}
     </div>
 
@@ -909,7 +1146,7 @@ function viewArena(){
         <button class="btn ${friendListTab==='requests'?'':'ghost'}" data-friendtab="requests">Richieste (${state.incoming.length})</button>
       </div>
       ${friendListTab === 'friends'
-        ? (state.friends.length ? state.friends.map(f => `<div class="listrow"><div class="grow"><b>${f.nickname}</b><small>${f.code} · ${f.score||0} pts</small></div></div>`).join('') : '<div class="empty">Nessun amico collegato al momento.</div>')
+        ? (state.friends.length ? state.friends.map(f => `<div class="listrow"><div class="grow"><b>${f.nickname}</b><small>${f.code} · ${f.score||150} pts</small></div></div>`).join('') : '<div class="empty">Nessun amico collegato al momento.</div>')
         : (state.incoming.length ? state.incoming.map(r => `<div class="listrow"><div class="grow"><b>${r.nickname}</b><small>${r.code}</small></div><button class="btn" data-accept="${r.uid}">ACCETTA</button></div>`).join('') : '<div class="empty">Nessuna richiesta in sospeso.</div>')
       }
     </div>
@@ -944,7 +1181,7 @@ function viewProfile(){
 
     <div class="card">
       <div class="row">
-        <div class="avatar">${(p.nickname||'EL').slice(0,2).toUpperCase()}</div>
+        <div class="avatar">${(p.nickname||'TU').slice(0,2).toUpperCase()}</div>
         <div>
           <b>${p.nickname || 'ATLETA'}</b>
           <div class="sub">Dati usati per calibrazione forza/peso</div>
@@ -1024,7 +1261,7 @@ function syncHeader(){
   $('#topCode').textContent = state.profile.code || 'LFT-0000';
   $('#streak').textContent = calcStreak();
   $('#avgPts').textContent = avg;
-  $('#xpbar').style.width = Math.min(100, Math.max(8, (state.logs.length * 15) % 100 || 15)) + '%';
+  $('#xpbar').style.width = Math.min(100, Math.max(12, (state.logs.length * 15) % 100 || 20)) + '%';
   $('#authStatus').textContent = currentUser ? 'GOOGLE CONNESSO' : 'LOCALE / OSPITE';
 }
 
@@ -1050,12 +1287,11 @@ async function syncUserCloud(){
   if (!db || !currentUser) return;
   try {
     const uid = currentUser.uid;
-    const myMacros = MACROS.map(m => macroScore(m.key));
     await db.collection('users').doc(uid).set({
       nickname: state.profile.nickname,
       code: state.profile.code,
       score: overallScore(),
-      macros: myMacros,
+      macros: radar6Scores(),
       level: String(Math.max(1, Math.floor(state.logs.length / 3) + 1)).padStart(2,'0'),
       shareDetails: !!state.profile.shareDetails,
       updatedAt: firebase.firestore.FieldValue.serverTimestamp()
@@ -1065,74 +1301,93 @@ async function syncUserCloud(){
   }
 }
 
+document.addEventListener('input', e => {
+  if (!e.target) return;
+  if (e.target.id === 'exInput'){
+    manualTimeMode = null;
+    syncTrainMetricUI();
+  } else if (['wInput','rInput','sInput'].includes(e.target.id)){
+    const exName = ($('#exInput')?.value || '').trim();
+    const box = $('#exPreviewTags');
+    if (box){
+      box.innerHTML = renderTargetPreview(
+        exName,
+        Number($('#wInput')?.value || 0),
+        Number($('#rInput')?.value || 1),
+        Number($('#sInput')?.value || 1),
+        isTimeExerciseName(exName)
+      );
+    }
+  }
+});
+
 document.addEventListener('click', async e => {
   const b = e.target.closest('button');
-  const pick = e.target.closest('[data-pick-district]');
-
-  if (pick){
-    selectedDistrictId = pick.dataset.pickDistrict;
-    render();
-    return;
-  }
-
   if (!b) return;
 
-  if (b.dataset.tab){
-    tab = b.dataset.tab;
-    render();
+  if (b.dataset.metricmode){
+    manualTimeMode = (b.dataset.metricmode === 'time');
+    syncTrainMetricUI();
     return;
   }
 
-  if (b.dataset.homesub){
-    homeSub = b.dataset.homesub;
-    render();
-    return;
-  }
-
-  if (b.dataset.mapmode){
-    mapMode = b.dataset.mapmode;
-    render();
-    return;
-  }
-
-  if (b.dataset.toggleMacro){
-    const k = b.dataset.toggleMacro;
-    openMacro[k] = !openMacro[k];
-    render();
-    return;
-  }
-
-  if (b.dataset.arenasub){
-    arenaSubTab = b.dataset.arenasub;
-    render();
-    return;
-  }
-
-  if (b.dataset.friendtab){
-    friendListTab = b.dataset.friendtab;
-    render();
-    return;
-  }
+  if (b.dataset.tab){ tab = b.dataset.tab; render(); return; }
+  if (b.dataset.homesub){ homeSub = b.dataset.homesub; render(); return; }
+  if (b.dataset.arenasub){ arenaSubTab = b.dataset.arenasub; render(); return; }
+  if (b.dataset.friendtab){ friendListTab = b.dataset.friendtab; render(); return; }
 
   if (b.dataset.action === 'saveWorkout'){
-    const districtId = $('#exSelect').value;
+    const exerciseName = ($('#exInput').value || '').trim();
     const weight = Number($('#wInput').value);
-    const reps = Number($('#rInput').value);
+    const metricVal = Number($('#rInput').value);
     const sets = Number($('#sInput').value);
-    if (!Number.isFinite(weight) || weight < 0 || reps < 1 || sets < 1){
-      toast('Controlla carico, ripetizioni e serie');
+    const timeMode = isTimeExerciseName(exerciseName);
+
+    if (!exerciseName || !Number.isFinite(weight) || weight < 0 || metricVal < 1 || sets < 1){
+      toast('Inserisci un esercizio e valori validi');
       return;
     }
-    const dist = DISTRICTS.find(x => x.id === districtId);
-    const entry = { districtId, weight, reps, sets, date: new Date().toISOString() };
+    const targets = resolveExerciseTargets(exerciseName);
+    const entry = {
+      exerciseName,
+      targets,
+      weight,
+      isTime: timeMode,
+      seconds: timeMode ? metricVal : 0,
+      reps: timeMode ? 1 : metricVal,
+      sets,
+      date: new Date().toISOString()
+    };
     state.logs.push(entry);
+    if (targets.length) selectedMuscleId = targets[0][0];
+    const perfDesc = timeMode
+      ? `${sets}×${metricVal} sec${weight > 0 ? ` (+${weight} kg)` : ''}`
+      : `${sets}×${metricVal} @ ${weight} kg`;
     state.feed.unshift({
-      text: `${state.profile.nickname} ha registrato ${weight} kg × ${reps} su ${dist ? dist.exName : districtId}`,
+      text: `${state.profile.nickname} ha registrato ${exerciseName} (${perfDesc})`,
       time: 'Adesso'
     });
     saveLocal();
     await syncUserCloud();
-    toast('Serie salvata · Rank aggiornato');
+    toast('XP distribuito sui muscoli coinvolti');
+    render();
+    return;
+  }
+
+  if (b.dataset.action === 'saveMaxLift'){
+    const name = ($('#maxExInput').value || '').trim();
+    const maxKg = Number($('#maxKgInput').value);
+    if (!name || !Number.isFinite(maxKg) || maxKg <= 0){
+      toast('Inserisci macchinario e massimale in kg');
+      return;
+    }
+    const targets = resolveExerciseTargets(name);
+    const key = name.toLowerCase();
+    state.maxLifts[key] = { name, maxKg, targets, updatedAt: new Date().toISOString() };
+    if (targets.length) selectedMuscleId = targets[0][0];
+    saveLocal();
+    await syncUserCloud();
+    toast(`Massimale ${maxKg} kg salvato per ${name}`);
     render();
     return;
   }
@@ -1228,9 +1483,9 @@ document.addEventListener('click', async e => {
         uid: doc.id,
         nickname: uData.nickname || raw,
         code: uData.code || raw,
-        score: uData.score || 0,
+        score: uData.score || 150,
         level: uData.level || '01',
-        macros: uData.macros || [0,0,0,0,0,0]
+        macros: uData.macros || [150,150,150,150,150,150]
       });
       saveLocal();
       toast('Amico aggiunto alla tua crew');
@@ -1275,8 +1530,9 @@ document.addEventListener('click', async e => {
   }
 
   if (b.dataset.action === 'resetAll'){
-    if (confirm('Vuoi azzerare allenamenti e dati locali?')){
+    if (confirm('Vuoi azzerare allenamenti, massimali e dati locali (torneranno tutti a Bronze)?')){
       state.logs = [];
+      state.maxLifts = {};
       state.feed = [];
       saveLocal();
       toast('Dati locali azzerati');
@@ -1290,6 +1546,9 @@ document.addEventListener('change', e => {
   if (e.target && e.target.id === 'oppSelect'){
     selectedOpponentId = e.target.value;
     render();
+  } else if (e.target && e.target.id === 'exInput'){
+    manualTimeMode = null;
+    syncTrainMetricUI();
   }
 });
 
@@ -1297,7 +1556,7 @@ if (auth){
   auth.onAuthStateChanged(async user => {
     currentUser = user;
     if (user){
-      if (!state.profile.nickname || state.profile.nickname === 'ELIA.EXE'){
+      if (!state.profile.nickname || state.profile.nickname === 'TUCANO'){
         state.profile.nickname = (user.displayName || 'ATLETA').toUpperCase();
       }
       state.profile.code = genCode(user.uid);
