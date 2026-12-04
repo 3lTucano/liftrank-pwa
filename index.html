@@ -221,10 +221,51 @@ const EXERCISE_DB = [
   { name:'Croci ai cavi / Cable Fly / Cable Crossover', isTime:false, targets:[['chest',1.0],['delts_ant',0.30]] },
   { name:'Croci manubri su panca (Dumbbell Fly)', isTime:false, targets:[['chest',1.0],['delts_ant',0.25]] },
   { name:'Pullover manubrio / bilanciere / cavo', isTime:false, targets:[['lats',0.85],['chest',0.75],['triceps',0.35],['delts_post',0.30]] },
-  { name:'Piegamenti sulle braccia / Push-up (Corpo libero)', isTime:false, targets:[['chest',1.0],['delts_ant',0.45],['triceps',0.50],['abs',0.25]] },
-  { name:'Pike Push-up / Handstand Push-up (Corpo libero)', isTime:false, targets:[['delts_ant',1.0],['delts_lat',0.55],['triceps',0.65],['chest',0.35]] },
-  { name:'Dip alle parallele / Chest Dip (Corpo libero / Zavorra)', isTime:false, targets:[['chest',0.85],['triceps',1.0],['delts_ant',0.50]] },
 
+  // --- CORPO LIBERO / CALISTHENICS (IT & US) ---
+  { name:'Piegamenti sulle braccia / Push-up (Corpo libero)', isTime:false, targets:[['chest',1.0],['delts_ant',0.45],['triceps',0.50],['abs',0.25]] },
+  { name:'Piegamenti stretti / Diamond Push-up / Close-Grip Push-up', isTime:false, targets:[['triceps',1.0],['chest',0.80],['delts_ant',0.45]] },
+  { name:'Piegamenti larghi / Wide Push-up', isTime:false, targets:[['chest',1.0],['delts_ant',0.45],['triceps',0.35]] },
+  { name:'Piegamenti declinati / Decline Push-up (piedi rialzati)', isTime:false, targets:[['chest',1.0],['delts_ant',0.65],['triceps',0.50],['abs',0.30]] },
+  { name:'Piegamenti inclinati / Incline Push-up (mani rialzate)', isTime:false, targets:[['chest',1.0],['delts_ant',0.40],['triceps',0.45]] },
+  { name:'Piegamenti esplosivi / Plyo Push-up / Clap Push-up', isTime:false, targets:[['chest',1.0],['triceps',0.65],['delts_ant',0.55],['abs',0.30]] },
+  { name:'Archer Push-up / Piegamenti ad arciere (Corpo libero)', isTime:false, targets:[['chest',1.0],['triceps',0.60],['delts_ant',0.50]] },
+  { name:'Hindu Push-up / Dive Bomber Push-up (Corpo libero)', isTime:false, targets:[['chest',0.95],['delts_ant',0.85],['triceps',0.70],['lats',0.45]] },
+  { name:'Pike Push-up / Handstand Push-up / HSPU (Corpo libero)', isTime:false, targets:[['delts_ant',1.0],['delts_lat',0.55],['triceps',0.65],['chest',0.35]] },
+  { name:'Dip alle parallele / Parallel Bar Dip (Corpo libero / Zavorra)', isTime:false, targets:[['triceps',1.0],['chest',0.85],['delts_ant',0.50]] },
+  { name:'Dip tra panche / Bench Dip / Tricep Dip (Corpo libero)', isTime:false, targets:[['triceps',1.0],['chest',0.50],['delts_ant',0.35]] },
+
+  { name:'Trazioni alla sbarra / Pull-up (presa prona · Corpo libero)', isTime:false, targets:[['lats',1.0],['upper_back',0.65],['biceps',0.55],['forearms',0.45],['delts_post',0.35]] },
+  { name:'Trazioni supine / Chin-up (presa supina · Corpo libero)', isTime:false, targets:[['lats',0.95],['biceps',0.85],['upper_back',0.55],['forearms',0.40]] },
+  { name:'Trazioni a presa neutra / Neutral-Grip Pull-up', isTime:false, targets:[['lats',1.0],['upper_back',0.60],['biceps',0.65],['forearms',0.45]] },
+  { name:'Trazioni al petto / Chest-to-Bar Pull-up', isTime:false, targets:[['lats',1.0],['upper_back',0.80],['delts_post',0.50],['biceps',0.55]] },
+  { name:'Muscle-up alla sbarra / anelli / Bar or Ring Muscle-up', isTime:false, targets:[['lats',1.0],['triceps',0.80],['chest',0.75],['biceps',0.65],['upper_back',0.65]] },
+  { name:'Rematore inverso / Australian Pull-up / Inverted Row / Body Row', isTime:false, targets:[['upper_back',1.0],['lats',0.80],['delts_post',0.60],['biceps',0.55],['lower_back',0.30]] },
+  { name:'Estensioni lombari a terra / Superman / Back Extension a corpo libero', isTime:false, targets:[['lower_back',1.0],['glutes',0.75],['hamstrings',0.50]] },
+
+  { name:'Squat a corpo libero / Air Squat / Bodyweight Squat', isTime:false, targets:[['quads',1.0],['glutes',0.80],['hamstrings',0.40],['calves',0.30],['abs',0.25]] },
+  { name:'Jump Squat / Squat con salto (Corpo libero)', isTime:false, targets:[['quads',1.0],['glutes',0.85],['calves',0.55],['hamstrings',0.40]] },
+  { name:'Pistol Squat / Squat su una gamba (Corpo libero)', isTime:false, targets:[['quads',1.0],['glutes',0.90],['hamstrings',0.45],['abs',0.35]] },
+  { name:'Sissy Squat a corpo libero', isTime:false, targets:[['quads',1.0],['abs',0.35]] },
+  { name:'Affondi frontali / Forward Lunge (Corpo libero)', isTime:false, targets:[['quads',0.95],['glutes',0.90],['hamstrings',0.45],['adductors',0.40]] },
+  { name:'Affondi indietro / Reverse Lunge (Corpo libero)', isTime:false, targets:[['glutes',0.95],['quads',0.90],['hamstrings',0.50],['adductors',0.40]] },
+  { name:'Affondi camminati / Walking Lunge (Corpo libero)', isTime:false, targets:[['quads',0.95],['glutes',0.90],['hamstrings',0.45],['calves',0.35]] },
+  { name:'Affondi laterali / Side Lunge / Cossack Squat (Corpo libero)', isTime:false, targets:[['adductors',0.95],['glutes',0.85],['quads',0.80],['hamstrings',0.45]] },
+  { name:'Bulgarian Split Squat a corpo libero', isTime:false, targets:[['quads',1.0],['glutes',0.90],['hamstrings',0.45]] },
+  { name:'Ponte glutei / Glute Bridge a corpo libero', isTime:false, targets:[['glutes',1.0],['hamstrings',0.65],['lower_back',0.35]] },
+  { name:'Hip Thrust a corpo libero / Single-Leg Glute Bridge', isTime:false, targets:[['glutes',1.0],['hamstrings',0.65],['quads',0.25]] },
+  { name:'Nordic Curl / Hamstring Walkout a corpo libero', isTime:false, targets:[['hamstrings',1.0],['glutes',0.65],['calves',0.30]] },
+  { name:'Calf Raise a corpo libero / Standing Calf Raise', isTime:false, targets:[['calves',1.0]] },
+
+  { name:'Crunch a terra / Crunch (Corpo libero)', isTime:false, targets:[['abs',1.0],['obliques',0.25]] },
+  { name:'Sit-up / Addominali completi (Corpo libero)', isTime:false, targets:[['abs',1.0],['obliques',0.30]] },
+  { name:'Bicycle Crunch / Crunch incrociato (Corpo libero)', isTime:false, targets:[['abs',0.95],['obliques',0.95]] },
+  { name:'Leg Raise / Alzate gambe sdraiato o alla sbarra (Corpo libero)', isTime:false, targets:[['abs',1.0],['obliques',0.40]] },
+  { name:'Mountain Climber (Corpo libero)', isTime:false, targets:[['abs',1.0],['obliques',0.65],['delts_ant',0.40],['quads',0.35]] },
+  { name:'Burpee / Burpee con piegamento (Corpo libero)', isTime:false, targets:[['quads',0.85],['chest',0.75],['abs',0.75],['delts_ant',0.60],['triceps',0.55],['calves',0.50]] },
+  { name:'Jumping Jack / Squat Thrust (Corpo libero)', isTime:false, targets:[['calves',0.75],['quads',0.65],['delts_lat',0.55],['abs',0.35]] },
+
+  // --- SPALLE, SCHIENA, BRACCIA, GAMBE (PESI / MACCHINARI) ---
   { name:'Military Press / Overhead Press (OHP)', isTime:false, targets:[['delts_ant',1.0],['delts_lat',0.55],['triceps',0.55],['traps',0.35]] },
   { name:'Lento avanti manubri / Arnold Press', isTime:false, targets:[['delts_ant',1.0],['delts_lat',0.60],['triceps',0.50]] },
   { name:'Shoulder Press Macchinario (Seated Shoulder Press)', isTime:false, targets:[['delts_ant',1.0],['delts_lat',0.60],['triceps',0.50]] },
@@ -238,9 +279,6 @@ const EXERCISE_DB = [
 
   { name:'Pull down / Iso lateral pulldown (Lever Machine)', isTime:false, targets:[['lats',1.0],['upper_back',0.60],['biceps',0.55],['delts_post',0.35],['forearms',0.30]] },
   { name:'Lat Machine avanti / Lat Pulldown', isTime:false, targets:[['lats',1.0],['upper_back',0.50],['biceps',0.50],['forearms',0.30]] },
-  { name:'Trazioni alla sbarra / Pull-up / Chin-up (Corpo libero)', isTime:false, targets:[['lats',1.0],['upper_back',0.60],['biceps',0.55],['forearms',0.40]] },
-  { name:'Muscle-up alla sbarra / anelli (Corpo libero)', isTime:false, targets:[['lats',1.0],['chest',0.70],['triceps',0.75],['biceps',0.65],['upper_back',0.65]] },
-  { name:'Australian Pull-up / Inverted Row (Corpo libero)', isTime:false, targets:[['upper_back',1.0],['lats',0.75],['delts_post',0.55],['biceps',0.50]] },
   { name:'Rematore con bilanciere (Barbell Row / Pendlay Row)', isTime:false, targets:[['upper_back',1.0],['lats',0.80],['lower_back',0.45],['delts_post',0.45],['biceps',0.45]] },
   { name:'Rematore manubrio / One-Arm Dumbbell Row', isTime:false, targets:[['lats',0.95],['upper_back',0.90],['delts_post',0.45],['biceps',0.45]] },
   { name:'T-Bar Row / Landmine Row', isTime:false, targets:[['upper_back',1.0],['lats',0.85],['lower_back',0.45],['biceps',0.45]] },
@@ -248,7 +286,7 @@ const EXERCISE_DB = [
   { name:'Chest Supported Row / Seal Row Macchinario', isTime:false, targets:[['upper_back',1.0],['lats',0.80],['delts_post',0.50],['biceps',0.45]] },
   { name:'Stacco da terra / Deadlift / Trap Bar Deadlift', isTime:false, targets:[['lower_back',1.0],['glutes',0.85],['hamstrings',0.80],['quads',0.55],['traps',0.60],['forearms',0.55]] },
   { name:'Stacco Rumeno / RDL / Good Morning', isTime:false, targets:[['hamstrings',1.0],['glutes',0.85],['lower_back',0.65],['forearms',0.40]] },
-  { name:'Hyperextension / Back Extension / Superman', isTime:false, targets:[['lower_back',1.0],['glutes',0.75],['hamstrings',0.55]] },
+  { name:'Hyperextension / Back Extension', isTime:false, targets:[['lower_back',1.0],['glutes',0.75],['hamstrings',0.55]] },
 
   { name:'Curl bilanciere / EZ Bar Curl / Preacher Curl', isTime:false, targets:[['biceps',1.0],['forearms',0.45]] },
   { name:'Curl manubri / Concentration Curl / Cable Curl', isTime:false, targets:[['biceps',1.0],['forearms',0.35]] },
@@ -264,32 +302,35 @@ const EXERCISE_DB = [
   { name:'Leg Press 45° / Horizontal Leg Press', isTime:false, targets:[['quads',1.0],['glutes',0.70],['hamstrings',0.40],['adductors',0.40]] },
   { name:'Leg Extension Macchinario', isTime:false, targets:[['quads',1.0]] },
   { name:'Leg Curl sdraiato / seduto / Seated or Lying Leg Curl', isTime:false, targets:[['hamstrings',1.0],['calves',0.25]] },
-  { name:'Hip Thrust bilanciere / Hip Thrust Macchinario / Glute Bridge', isTime:false, targets:[['glutes',1.0],['hamstrings',0.60],['quads',0.30]] },
+  { name:'Hip Thrust bilanciere / Hip Thrust Macchinario', isTime:false, targets:[['glutes',1.0],['hamstrings',0.60],['quads',0.30]] },
   { name:'Abductor Machine / Glute Kickback / Clamshell', isTime:false, targets:[['glutes',1.0],['adductors',0.25]] },
   { name:'Adductor Machine / Adduttori Macchinario', isTime:false, targets:[['adductors',1.0],['glutes',0.25]] },
   { name:'Affondi / Bulgarian Split Squat / Step-up / Sled Push', isTime:false, targets:[['quads',0.95],['glutes',0.90],['hamstrings',0.45],['adductors',0.40]] },
-  { name:'Squat a corpo libero / Jump Squat / Pistol Squat', isTime:false, targets:[['quads',1.0],['glutes',0.80],['hamstrings',0.40],['calves',0.30]] },
   { name:'Calf Raise in piedi / seduto / Calf Press Macchinario', isTime:false, targets:[['calves',1.0]] },
 
+  // --- TAPIS ROULANT & ISOMETRICHE A TEMPO ---
   { name:'Tapis roulant / Corsa / Camminata (Treadmill)', isTime:true, targets:[['quads',1.0],['glutes',0.85],['calves',0.80],['hamstrings',0.60],['abs',0.35]] },
-
-  { name:'Cable Crunch / Crunch Macchinario / Sit-up / Leg Raise', isTime:false, targets:[['abs',1.0],['obliques',0.35]] },
+  { name:'Cable Crunch / Crunch Macchinario / Leg Raise', isTime:false, targets:[['abs',1.0],['obliques',0.35]] },
   { name:'Russian Twist / Woodchopper / Side Bend', isTime:false, targets:[['obliques',1.0],['abs',0.65]] },
-  { name:'Plank (Tenuta isometrica)', isTime:true, targets:[['abs',1.0],['obliques',0.65],['delts_ant',0.45],['glutes',0.35],['quads',0.25]] },
-  { name:'Side Plank (Tenuta laterale)', isTime:true, targets:[['obliques',1.0],['abs',0.60],['delts_lat',0.40],['glutes',0.35]] },
-  { name:'Wall Sit / Sedia al muro (Tenuta isometrica)', isTime:true, targets:[['quads',1.0],['glutes',0.65],['adductors',0.40],['abs',0.25]] },
-  { name:'Hollow Hold / L-Sit (Tenuta isometrica)', isTime:true, targets:[['abs',1.0],['obliques',0.55],['quads',0.30],['triceps',0.35]] },
-  { name:'Dead Hang / Sospensione sbarra (Tenuta)', isTime:true, targets:[['forearms',1.0],['lats',0.55],['traps',0.45]] }
+  { name:'Plank (Tenuta isometrica · Corpo libero)', isTime:true, targets:[['abs',1.0],['obliques',0.65],['delts_ant',0.45],['glutes',0.35],['quads',0.25]] },
+  { name:'Side Plank (Tenuta laterale · Corpo libero)', isTime:true, targets:[['obliques',1.0],['abs',0.60],['delts_lat',0.40],['glutes',0.35]] },
+  { name:'Wall Sit / Sedia al muro (Tenuta isometrica · Corpo libero)', isTime:true, targets:[['quads',1.0],['glutes',0.65],['adductors',0.40],['abs',0.25]] },
+  { name:'Hollow Hold / L-Sit (Tenuta isometrica · Corpo libero)', isTime:true, targets:[['abs',1.0],['obliques',0.55],['quads',0.30],['triceps',0.35]] },
+  { name:'Dead Hang / Sospensione alla sbarra (Corpo libero)', isTime:true, targets:[['forearms',1.0],['lats',0.55],['traps',0.45]] }
 ];
 
 let manualTimeMode = null;
+
+function isTreadmillExerciseName(exName){
+  return /tapis\s*-?\s*roulant|treadmill|corsa|camminat/i.test((exName || '').trim());
+}
 
 function isTimeExerciseName(exName){
   if (manualTimeMode !== null) return manualTimeMode;
   const clean = (exName || '').trim();
   const exact = EXERCISE_DB.find(x => x.name.toLowerCase() === clean.toLowerCase());
   if (exact) return !!exact.isTime;
-  return /tapis.?roulant|treadmill|corsa|camminat|plank|hold|wall.?sit|l.?sit|dead.?hang|sospension|tempo|secondi|sec\b|isometr/i.test(clean);
+  return /tapis\s*-?\s*roulant|treadmill|corsa|camminat|plank|hold|wall.?sit|l.?sit|dead.?hang|sospension|tempo|secondi|sec\b|minuti|min\b|isometr/i.test(clean);
 }
 
 function resolveExerciseTargets(exName){
@@ -301,7 +342,7 @@ function resolveExerciseTargets(exName){
   const hit = [];
   const add = (id, w) => { if (!hit.some(x => x[0] === id)) hit.push([id, w]); };
 
-  if (/tapis.?roulant|treadmill|corsa|camminat/.test(s)){
+  if (/tapis\s*-?\s*roulant|treadmill|corsa|camminat/.test(s)){
     add('quads',1.0); add('glutes',0.85); add('calves',0.80); add('hamstrings',0.60); add('abs',0.35);
   }
 
@@ -311,9 +352,19 @@ function resolveExerciseTargets(exName){
   if (/dead.?hang|sospension|hang/.test(s)){ add('forearms',1.0); add('lats',0.55); add('traps',0.45); }
   if (/hollow|l.?sit/.test(s)){ add('abs',1.0); add('obliques',0.55); add('quads',0.30); add('triceps',0.35); }
 
+  if (/burpee|squat.?thrust/.test(s)){ add('quads',0.85); add('chest',0.75); add('abs',0.75); add('delts_ant',0.60); add('triceps',0.55); add('calves',0.50); }
+  if (/jumping.?jack/.test(s)){ add('calves',0.75); add('quads',0.65); add('delts_lat',0.55); add('abs',0.35); }
+  if (/mountain.?climber/.test(s)){ add('abs',1.0); add('obliques',0.65); add('delts_ant',0.40); add('quads',0.35); }
+  if (/bicycle.?crunch|crunch.?incrociat/.test(s)){ add('abs',0.95); add('obliques',0.95); }
+  if (/sit.?up|crunch/.test(s)){ add('abs',1.0); add('obliques',0.30); }
+
   if (/pec.?deck|butterfly|croci|fly|crossover/.test(s)){ add('chest',1.0); add('delts_ant',0.30); }
   if (/pullover/.test(s)){ add('lats',0.85); add('chest',0.75); add('triceps',0.35); add('delts_post',0.30); }
-  if (/chest.?press|panca|bench|push.?up|piegament/.test(s)){
+  if (/diamond|close.?grip|stretti/.test(s) && /push.?up|piegament/.test(s)){
+    add('triceps',1.0); add('chest',0.80); add('delts_ant',0.45);
+  } else if (/pike.?push|handstand|hspu/.test(s)){
+    add('delts_ant',1.0); add('delts_lat',0.55); add('triceps',0.65); add('chest',0.35);
+  } else if (/chest.?press|panca|bench|push.?up|piegament|hindu|dive.?bomber|archer/.test(s)){
     if (/inclin/.test(s)){ add('chest',1.0); add('delts_ant',0.60); add('triceps',0.45); }
     else if (/declin/.test(s)){ add('chest',1.0); add('triceps',0.50); add('delts_ant',0.35); }
     else { add('chest',1.0); add('delts_ant',0.45); add('triceps',0.50); }
@@ -324,27 +375,29 @@ function resolveExerciseTargets(exName){
   if (/face.?pull|posterior|rear.?delt|reverse.?pec/.test(s)){ add('delts_post',1.0); add('upper_back',0.60); add('traps',0.45); }
   if (/upright.?row|tirate.?al.?mento/.test(s)){ add('delts_lat',0.85); add('traps',0.85); add('delts_ant',0.55); add('biceps',0.35); }
   if (/shrug|scrollat/.test(s)){ add('traps',1.0); add('upper_back',0.45); add('forearms',0.45); }
-  if (/military|overhead|ohp|shoulder.?press|lento.?avanti|arnold|pike.?push|handstand/.test(s)){
+  if (/military|overhead|ohp|shoulder.?press|lento.?avanti|arnold/.test(s)){
     add('delts_ant',1.0); add('delts_lat',0.55); add('triceps',0.55); add('traps',0.35);
   }
 
   if (/pull.?down|pulldown|iso.?lateral|lat.?machine|lat.?pulldown/.test(s)){
     add('lats',1.0); add('upper_back',0.60); add('biceps',0.55); add('delts_post',0.35); add('forearms',0.30);
   }
-  if (/trazion|pull.?up|chin.?up|muscle.?up/.test(s)){
-    add('lats',1.0); add('upper_back',0.60); add('biceps',0.55); add('forearms',0.40);
+  if (/chin.?up|supin/.test(s) && /trazion|pull/.test(s)){
+    add('lats',0.95); add('biceps',0.85); add('upper_back',0.55); add('forearms',0.40);
+  } else if (/trazion|pull.?up|muscle.?up/.test(s)){
+    add('lats',1.0); add('upper_back',0.65); add('biceps',0.55); add('forearms',0.45);
   }
-  if (/remator|row|pulley|t.?bar|seal/.test(s)){
-    add('upper_back',1.0); add('lats',0.80); add('delts_post',0.45); add('biceps',0.45);
+  if (/australian|inverted.?row|body.?row|remator|row|pulley|t.?bar|seal/.test(s)){
+    add('upper_back',1.0); add('lats',0.80); add('delts_post',0.50); add('biceps',0.50);
     if (/barbell|bilancier|t.?bar|pendlay/.test(s)) add('lower_back',0.45);
   }
-  if (/stacco|deadlift|rdl|rumen|good.?morning|hyperextension|back.?extension/.test(s)){
+  if (/superman|stacco|deadlift|rdl|rumen|good.?morning|hyperextension|back.?extension/.test(s)){
     add('lower_back',1.0); add('hamstrings',0.85); add('glutes',0.85); add('traps',0.55); add('forearms',0.45);
     if (/deadlift|stacco/.test(s) && !/rdl|rumen/.test(s)) add('quads',0.55);
   }
 
   if (/hammer|martello/.test(s)){ add('forearms',1.0); add('biceps',0.85); }
-  else if (/curl|bicipit|bicep|preacher|scott/.test(s) && !/leg/.test(s)){ add('biceps',1.0); add('forearms',0.40); }
+  else if (/curl|bicipit|bicep|preacher|scott/.test(s) && !/leg|nordic|hamstring/.test(s)){ add('biceps',1.0); add('forearms',0.40); }
   if (/dip/.test(s)){
     if (/chest|petto/.test(s)){ add('chest',0.90); add('triceps',0.85); add('delts_ant',0.50); }
     else { add('triceps',1.0); add('chest',0.75); add('delts_ant',0.45); }
@@ -354,14 +407,14 @@ function resolveExerciseTargets(exName){
   }
   if (/avambracc|forearm|wrist|farmer/.test(s)){ add('forearms',1.0); add('traps',0.45); }
 
-  if (/leg.?curl|femor|hamstring/.test(s)){ add('hamstrings',1.0); add('calves',0.25); }
-  if (/leg.?ext/.test(s)){ add('quads',1.0); }
-  if (/adductor/.test(s)){ add('adductors',1.0); add('glutes',0.25); }
-  if (/abductor|kickback|clamshell/.test(s)){ add('glutes',1.0); }
-  if (/hip.?thrust|glute.?bridge|ponte/.test(s)){ add('glutes',1.0); add('hamstrings',0.60); add('quads',0.30); }
+  if (/leg.?curl|femor|hamstring|nordic/.test(s)){ add('hamstrings',1.0); add('glutes',0.65); add('calves',0.25); }
+  if (/leg.?ext|sissy/.test(s)){ add('quads',1.0); }
+  if (/adductor|cossack|side.?lunge|affond.?lateral/.test(s)){ add('adductors',0.95); add('glutes',0.85); add('quads',0.80); }
+  if (/abductor|kickback|clamshell/.test(s)){ add('glutes',1.0); add('adductors',0.25); }
+  if (/hip.?thrust|glute.?bridge|ponte/.test(s)){ add('glutes',1.0); add('hamstrings',0.65); add('quads',0.30); }
   if (/polpacc|calf|calves/.test(s)){ add('calves',1.0); }
   if (/squat|leg.?press|hack|pendulum|affond|lunge|split.?squat|step.?up|sled/.test(s)){
-    add('quads',1.0); add('glutes',0.75); add('hamstrings',0.40); add('adductors',0.45);
+    add('quads',1.0); add('glutes',0.80); add('hamstrings',0.40); add('adductors',0.45);
     if (/squat|sled/.test(s)) add('lower_back',0.40);
   }
 
@@ -467,6 +520,18 @@ function epley1RM(weight, reps){
   return r === 1 ? w : w * (1 + r / 30);
 }
 
+function getLogTotalSeconds(logEntry){
+  if (Number.isFinite(Number(logEntry.totalSeconds)) && Number(logEntry.totalSeconds) > 0){
+    return Math.round(Number(logEntry.totalSeconds));
+  }
+  const mins = Number(logEntry.minutes) || 0;
+  const secs = Number(logEntry.seconds) || 0;
+  if (mins > 0 || secs > 0){
+    return Math.max(1, Math.round(mins * 60 + secs));
+  }
+  return Math.max(1, Math.round(Number(logEntry.reps) || 30));
+}
+
 function calcSetXpForMuscle(logEntry, mId){
   const targets = Array.isArray(logEntry.targets) ? logEntry.targets : resolveExerciseTargets(logEntry.exerciseName || '');
   const hit = targets.find(t => t[0] === mId);
@@ -476,10 +541,12 @@ function calcSetXpForMuscle(logEntry, mId){
   const w = Math.max(0, Number(logEntry.weight) || 0);
   const s = Math.max(1, Number(logEntry.sets) || 1);
 
-  if (logEntry.isTime || logEntry.seconds){
-    const sec = Math.max(1, Number(logEntry.seconds ?? logEntry.reps) || 30);
+  if (logEntry.isTime || logEntry.seconds || logEntry.minutes || logEntry.totalSeconds){
+    const sec = getLogTotalSeconds(logEntry);
+    const incline = Math.max(0, Number(logEntry.incline) || 0);
+    const inclineBonus = 1 + Math.min(1.5, incline * 0.08);
     const loadBonus = 1 + Math.min(1.5, w / 40);
-    const timeStimulus = ((sec / 30) * 14) * loadBonus * (1 + Math.min(0.5, (s - 1) * 0.15));
+    const timeStimulus = ((sec / 30) * 14) * loadBonus * inclineBonus * (1 + Math.min(0.5, (s - 1) * 0.15));
     return Math.round(timeStimulus * pctWeight);
   }
 
@@ -512,9 +579,11 @@ function muscleScore(mId, logsArr = state.logs, maxLiftsObj = state.maxLifts, bw
     const hit = targets.find(t => t[0] === mId);
     if (hit){
       const wFactor = Number(hit[1]) || 0;
-      if (l.isTime || l.seconds){
-        const sec = Math.max(1, Number(l.seconds ?? l.reps) || 30);
-        const equivStrength = Math.min(bwVal * 0.65, (sec / 90) * (bwVal * 0.24) * wFactor);
+      if (l.isTime || l.seconds || l.minutes || l.totalSeconds){
+        const sec = getLogTotalSeconds(l);
+        const incline = Math.max(0, Number(l.incline) || 0);
+        const inclineMult = 1 + Math.min(1.0, incline * 0.06);
+        const equivStrength = Math.min(bwVal * 0.75, (sec / 90) * (bwVal * 0.24) * wFactor * inclineMult);
         if (equivStrength > peakWeighted1RM) peakWeighted1RM = equivStrength;
       } else {
         const orm = epley1RM(l.weight, l.reps) * wFactor;
@@ -569,7 +638,7 @@ function radar6Scores(logsArr = state.logs){
 
 function totalVolume(logsArr = state.logs){
   return Math.round(logsArr.reduce((acc, l) => {
-    if (l.isTime || l.seconds) return acc + (Number(l.weight)||0) * (Number(l.sets)||1);
+    if (l.isTime || l.seconds || l.minutes || l.totalSeconds) return acc + (Number(l.weight)||0) * (Number(l.sets)||1);
     return acc + (Number(l.weight)||0) * (Number(l.reps)||0) * (Number(l.sets)||0);
   }, 0));
 }
@@ -947,16 +1016,21 @@ function viewHome(){
   `;
 }
 
-function renderTargetPreview(exName, wVal = 60, rOrSecVal = 8, sVal = 3, timeMode = false){
+function renderTargetPreview(exName, opts = {}){
+  const isTreadmill = isTreadmillExerciseName(exName);
+  const timeMode = !!opts.timeMode;
   const targets = resolveExerciseTargets(exName);
   const sampleLog = {
     exerciseName: exName,
     targets,
-    weight: wVal,
-    reps: timeMode ? 1 : rOrSecVal,
-    seconds: timeMode ? rOrSecVal : 0,
+    weight: Number(opts.weight) || 0,
+    reps: timeMode ? 1 : (Number(opts.reps) || 8),
+    minutes: isTreadmill ? (Number(opts.minutes) || 0) : 0,
+    seconds: isTreadmill ? (Number(opts.seconds) || 0) : (timeMode ? (Number(opts.totalSec) || 90) : 0),
+    totalSeconds: isTreadmill ? ((Number(opts.minutes) || 0) * 60 + (Number(opts.seconds) || 0)) : (timeMode ? (Number(opts.totalSec) || 90) : 0),
+    incline: isTreadmill ? (Number(opts.incline) || 0) : 0,
     isTime: timeMode,
-    sets: sVal
+    sets: Number(opts.sets) || 1
   };
   return targets.map(([mId, w]) => {
     const m = MUSCLES.find(x => x.id === mId);
@@ -966,13 +1040,83 @@ function renderTargetPreview(exName, wVal = 60, rOrSecVal = 8, sVal = 3, timeMod
   }).join('');
 }
 
+function renderMetricInputsHtml(exName, timeMode){
+  const isTreadmill = isTreadmillExerciseName(exName);
+  if (isTreadmill){
+    return `
+      <div class="grid3">
+        <div>
+          <label class="field">Minuti</label>
+          <input id="minInput" class="input" type="number" min="0" value="15">
+        </div>
+        <div>
+          <label class="field">Secondi</label>
+          <input id="secInput" class="input" type="number" min="0" max="59" value="0">
+        </div>
+        <div>
+          <label class="field">Inclinazione (%)</label>
+          <input id="incInput" class="input" type="number" min="0" max="40" step=".5" value="5">
+        </div>
+      </div>
+      <div class="grid2">
+        <div>
+          <label class="field">Velocità (km/h · opz.)</label>
+          <input id="wInput" class="input" type="number" min="0" step=".1" value="6">
+        </div>
+        <div>
+          <label class="field">Ripetizioni / Tratti</label>
+          <input id="sInput" class="input" type="number" min="1" value="1">
+        </div>
+      </div>
+    `;
+  }
+  return `
+    <div class="grid3">
+      <div>
+        <label class="field" id="wLabel">${timeMode ? 'Zavorra (kg)' : 'Carico (kg)'}</label>
+        <input id="wInput" class="input" type="number" min="0" step=".5" value="${timeMode ? 0 : 60}">
+      </div>
+      <div>
+        <label class="field" id="rLabel">${timeMode ? 'Tempo (secondi)' : 'Ripetizioni'}</label>
+        <input id="rInput" class="input" type="number" min="1" value="${timeMode ? 90 : 8}">
+      </div>
+      <div>
+        <label class="field">Serie</label>
+        <input id="sInput" class="input" type="number" min="1" value="3">
+      </div>
+    </div>
+  `;
+}
+
+function readCurrentMetricOpts(exName){
+  const timeMode = isTimeExerciseName(exName);
+  const isTreadmill = isTreadmillExerciseName(exName);
+  if (isTreadmill){
+    return {
+      timeMode: true,
+      minutes: Number($('#minInput')?.value) || 0,
+      seconds: Number($('#secInput')?.value) || 0,
+      incline: Number($('#incInput')?.value) || 0,
+      weight: Number($('#wInput')?.value) || 0,
+      sets: Number($('#sInput')?.value) || 1
+    };
+  }
+  return {
+    timeMode,
+    weight: Number($('#wInput')?.value) || 0,
+    totalSec: Number($('#rInput')?.value) || 90,
+    reps: Number($('#rInput')?.value) || 8,
+    sets: Number($('#sInput')?.value) || 3
+  };
+}
+
 function viewTrain(){
   const grouped = {};
   state.logs.slice().reverse().forEach(l => {
     const dayKey = new Date(l.date).toLocaleDateString('it-IT', { day:'2-digit', month:'short' });
     if (!grouped[dayKey]) grouped[dayKey] = { items:[], kg:0 };
     grouped[dayKey].items.push(l);
-    if (!(l.isTime || l.seconds)){
+    if (!(l.isTime || l.seconds || l.minutes || l.totalSeconds)){
       grouped[dayKey].kg += (Number(l.weight)||0) * (Number(l.reps)||0) * (Number(l.sets)||0);
     }
   });
@@ -994,35 +1138,25 @@ function viewTrain(){
 
     <div class="card" style="margin-top:12px">
       <div class="between">
-        <label class="field" style="margin:0">Esercizio, macchinario o tempo</label>
+        <label class="field" style="margin:0">Esercizio, corpo libero, tapis roulant o tempo</label>
         <div class="seg" id="metricModeSeg">
           <button type="button" data-metricmode="reps" class="${!timeMode?'active':''}">REPS</button>
-          <button type="button" data-metricmode="time" class="${timeMode?'active':''}">TEMPO (SEC)</button>
+          <button type="button" data-metricmode="time" class="${timeMode?'active':''}">TEMPO</button>
         </div>
       </div>
-      <input id="exInput" class="input" style="margin-top:8px" list="exerciseList" value="${defaultEx}" placeholder="Scrivi o scegli qualsiasi esercizio IT/US, macchinario o corpo libero...">
+      <input id="exInput" class="input" style="margin-top:8px" list="exerciseList" value="${defaultEx}" placeholder="Scrivi o scegli qualsiasi esercizio IT/US, corpo libero, tapis roulant...">
       <datalist id="exerciseList">
         ${EXERCISE_DB.map(e => `<option value="${e.name}"></option>`).join('')}
       </datalist>
 
       <div class="eyebrow" style="margin-top:10px">RIPARTIZIONE PERCENTUALE & XP STIMATA</div>
-      <div class="tagrow" id="exPreviewTags">${renderTargetPreview(defaultEx, 60, 8, 3, timeMode)}</div>
+      <div class="tagrow" id="exPreviewTags">${renderTargetPreview(defaultEx, { timeMode, weight: 60, reps: 8, sets: 3 })}</div>
 
-      <div class="grid3">
-        <div>
-          <label class="field" id="wLabel">${timeMode ? 'Zavorra (kg)' : 'Carico (kg)'}</label>
-          <input id="wInput" class="input" type="number" min="0" step=".5" value="${timeMode ? 0 : 60}">
-        </div>
-        <div>
-          <label class="field" id="rLabel">${timeMode ? 'Tempo (secondi)' : 'Ripetizioni'}</label>
-          <input id="rInput" class="input" type="number" min="1" value="${timeMode ? 90 : 8}">
-        </div>
-        <div>
-          <label class="field">Serie</label>
-          <input id="sInput" class="input" type="number" min="1" value="3">
-        </div>
+      <div id="metricFieldsHost">
+        ${renderMetricInputsHtml(defaultEx, timeMode)}
       </div>
-      <div class="sub" style="margin-top:6px">Su esercizi come <b>Plank</b> o <b>Tapis roulant</b> imposti i secondi di tenuta/attività (e l'eventuale zavorra/pendenza); su carichi a ripetizioni il volume/XP cresce in modo realistico rispetto al solo massimale.</div>
+
+      <div class="sub" style="margin-top:6px">Sul <b>Tapis roulant</b> inserisci <b>Minuti</b>, <b>Secondi</b> e <b>Inclinazione (%)</b>; sugli esercizi a corpo libero (pull-up, push-up, dip, squat, plank, burpee, ecc.) puoi inserire anche un'eventuale zavorra in kg.</div>
       <button class="btn full" data-action="saveWorkout">SALVA SERIE & DISTRIBUISCI XP</button>
     </div>
 
@@ -1088,9 +1222,20 @@ function viewTrain(){
             const xp = calcSetXpForMuscle(item, id);
             return `${mName} (${Math.round(w*100)}% · +${xp} XP)`;
           }).join(' · ');
-          const perfText = (item.isTime || item.seconds)
-            ? `${item.sets} × ${item.seconds ?? item.reps} sec${Number(item.weight)>0 ? ` (+${item.weight} kg)` : ''}`
-            : `${item.sets} × ${item.reps} · ${item.weight} kg`;
+          let perfText = '';
+          if (isTreadmillExerciseName(item.exerciseName || '')){
+            const totSec = getLogTotalSeconds(item);
+            const mm = String(Math.floor(totSec / 60)).padStart(2,'0');
+            const ss = String(totSec % 60).padStart(2,'0');
+            const inc = Number(item.incline) || 0;
+            const spd = Number(item.weight) || 0;
+            perfText = `${mm}m ${ss}s · incl. ${inc}%${spd > 0 ? ` · ${spd} km/h` : ''}`;
+          } else if (item.isTime || item.seconds || item.minutes || item.totalSeconds){
+            const totSec = getLogTotalSeconds(item);
+            perfText = `${item.sets} × ${totSec} sec${Number(item.weight)>0 ? ` (+${item.weight} kg)` : ''}`;
+          } else {
+            perfText = `${item.sets} × ${item.reps} · ${item.weight} kg`;
+          }
           return `<div class="listrow">
             <div class="grow">
               <b>${item.exerciseName || 'Esercizio'}</b>
@@ -1107,40 +1252,49 @@ function viewTrain(){
   `;
 }
 
-function syncTrainMetricUI(){
+function syncTrainMetricUI(forceRebuildFields = false){
   const exName = ($('#exInput')?.value || '').trim();
   const timeMode = isTimeExerciseName(exName);
+  const isTreadmill = isTreadmillExerciseName(exName);
+  const host = $('#metricFieldsHost');
+
+  const needsRebuild = forceRebuildFields
+    || (isTreadmill && !$('#minInput'))
+    || (!isTreadmill && !!$('#minInput'));
+
+  if (host && needsRebuild){
+    host.innerHTML = renderMetricInputsHtml(exName, timeMode);
+  }
+
   const wLabel = $('#wLabel');
   const rLabel = $('#rLabel');
   const rInput = $('#rInput');
   const wInput = $('#wInput');
   const seg = $('#metricModeSeg');
 
-  if (wLabel) wLabel.textContent = timeMode ? 'Zavorra (kg)' : 'Carico (kg)';
-  if (rLabel) rLabel.textContent = timeMode ? 'Tempo (secondi)' : 'Ripetizioni';
-  if (rInput && document.activeElement !== rInput){
-    const cur = Number(rInput.value);
-    if (timeMode && (!cur || cur < 15)) rInput.value = 90;
-    else if (!timeMode && cur >= 20) rInput.value = 8;
+  if (!isTreadmill){
+    if (wLabel) wLabel.textContent = timeMode ? 'Zavorra (kg)' : 'Carico (kg)';
+    if (rLabel) rLabel.textContent = timeMode ? 'Tempo (secondi)' : 'Ripetizioni';
+    if (rInput && document.activeElement !== rInput){
+      const cur = Number(rInput.value);
+      if (timeMode && (!cur || cur < 15)) rInput.value = 90;
+      else if (!timeMode && cur >= 20) rInput.value = 8;
+    }
+    if (wInput && document.activeElement !== wInput && timeMode && Number(wInput.value) === 60){
+      wInput.value = 0;
+    }
   }
-  if (wInput && document.activeElement !== wInput && timeMode && Number(wInput.value) === 60){
-    wInput.value = 0;
-  }
+
   if (seg){
     seg.querySelectorAll('button').forEach(btn => {
       const isTimeBtn = btn.dataset.metricmode === 'time';
       btn.classList.toggle('active', isTimeBtn === timeMode);
     });
   }
+
   const box = $('#exPreviewTags');
   if (box){
-    box.innerHTML = renderTargetPreview(
-      exName,
-      Number($('#wInput')?.value || 0),
-      Number($('#rInput')?.value || (timeMode ? 90 : 8)),
-      Number($('#sInput')?.value || 3),
-      timeMode
-    );
+    box.innerHTML = renderTargetPreview(exName, readCurrentMetricOpts(exName));
   }
 }
 
@@ -1529,18 +1683,12 @@ document.addEventListener('input', e => {
   if (!e.target) return;
   if (e.target.id === 'exInput'){
     manualTimeMode = null;
-    syncTrainMetricUI();
-  } else if (['wInput','rInput','sInput'].includes(e.target.id)){
+    syncTrainMetricUI(false);
+  } else if (['wInput','rInput','sInput','minInput','secInput','incInput'].includes(e.target.id)){
     const exName = ($('#exInput')?.value || '').trim();
     const box = $('#exPreviewTags');
     if (box){
-      box.innerHTML = renderTargetPreview(
-        exName,
-        Number($('#wInput')?.value || 0),
-        Number($('#rInput')?.value || 1),
-        Number($('#sInput')?.value || 1),
-        isTimeExerciseName(exName)
-      );
+      box.innerHTML = renderTargetPreview(exName, readCurrentMetricOpts(exName));
     }
   }
 });
@@ -1591,7 +1739,7 @@ document.addEventListener('click', async e => {
 
   if (b.dataset.metricmode){
     manualTimeMode = (b.dataset.metricmode === 'time');
-    syncTrainMetricUI();
+    syncTrainMetricUI(false);
     return;
   }
 
@@ -1602,32 +1750,70 @@ document.addEventListener('click', async e => {
 
   if (b.dataset.action === 'saveWorkout'){
     const exerciseName = ($('#exInput').value || '').trim();
-    const weight = Number($('#wInput').value);
-    const metricVal = Number($('#rInput').value);
-    const sets = Number($('#sInput').value);
     const timeMode = isTimeExerciseName(exerciseName);
-
-    if (!exerciseName || !Number.isFinite(weight) || weight < 0 || metricVal < 1 || sets < 1){
-      toast('Inserisci un esercizio e valori validi');
-      return;
-    }
+    const isTreadmill = isTreadmillExerciseName(exerciseName);
     const targets = resolveExerciseTargets(exerciseName);
-    const entry = {
-      id: 'log_' + Date.now() + '_' + Math.random().toString(36).slice(2,7),
-      exerciseName,
-      targets,
-      weight,
-      isTime: timeMode,
-      seconds: timeMode ? metricVal : 0,
-      reps: timeMode ? 1 : metricVal,
-      sets,
-      date: new Date().toISOString()
-    };
+
+    let entry = null;
+    let perfDesc = '';
+
+    if (isTreadmill){
+      const mins = Math.max(0, Number($('#minInput')?.value) || 0);
+      const secs = Math.max(0, Number($('#secInput')?.value) || 0);
+      const incline = Math.max(0, Number($('#incInput')?.value) || 0);
+      const speed = Math.max(0, Number($('#wInput')?.value) || 0);
+      const sets = Math.max(1, Number($('#sInput')?.value) || 1);
+      const totalSeconds = mins * 60 + secs;
+
+      if (!exerciseName || totalSeconds < 1){
+        toast('Inserisci almeno minuti o secondi per il tapis roulant');
+        return;
+      }
+      entry = {
+        id: 'log_' + Date.now() + '_' + Math.random().toString(36).slice(2,7),
+        exerciseName,
+        targets,
+        weight: speed,
+        incline,
+        minutes: mins,
+        seconds: secs,
+        totalSeconds,
+        isTime: true,
+        reps: 1,
+        sets,
+        date: new Date().toISOString()
+      };
+      const mm = String(Math.floor(totalSeconds / 60)).padStart(2,'0');
+      const ss = String(totalSeconds % 60).padStart(2,'0');
+      perfDesc = `${mm}m ${ss}s · incl. ${incline}%${speed > 0 ? ` · ${speed} km/h` : ''}`;
+    } else {
+      const weight = Number($('#wInput').value);
+      const metricVal = Number($('#rInput').value);
+      const sets = Number($('#sInput').value);
+
+      if (!exerciseName || !Number.isFinite(weight) || weight < 0 || metricVal < 1 || sets < 1){
+        toast('Inserisci un esercizio e valori validi');
+        return;
+      }
+      entry = {
+        id: 'log_' + Date.now() + '_' + Math.random().toString(36).slice(2,7),
+        exerciseName,
+        targets,
+        weight,
+        isTime: timeMode,
+        seconds: timeMode ? metricVal : 0,
+        totalSeconds: timeMode ? metricVal : 0,
+        reps: timeMode ? 1 : metricVal,
+        sets,
+        date: new Date().toISOString()
+      };
+      perfDesc = timeMode
+        ? `${sets}×${metricVal} sec${weight > 0 ? ` (+${weight} kg)` : ''}`
+        : `${sets}×${metricVal} @ ${weight} kg`;
+    }
+
     state.logs.push(entry);
     if (targets.length) selectedMuscleId = targets[0][0];
-    const perfDesc = timeMode
-      ? `${sets}×${metricVal} sec${weight > 0 ? ` (+${weight} kg)` : ''}`
-      : `${sets}×${metricVal} @ ${weight} kg`;
     state.feed.unshift({
       text: `${state.profile.nickname} ha registrato ${exerciseName} (${perfDesc})`,
       time: 'Adesso'
@@ -1863,7 +2049,7 @@ document.addEventListener('change', async e => {
     render();
   } else if (e.target.id === 'exInput'){
     manualTimeMode = null;
-    syncTrainMetricUI();
+    syncTrainMetricUI(false);
   }
 });
 
@@ -1893,7 +2079,7 @@ render();
 
 if ('serviceWorker' in navigator){
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js?v=15').catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=17').catch(() => {});
   });
 }
 
