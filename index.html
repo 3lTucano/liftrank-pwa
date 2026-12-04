@@ -425,6 +425,10 @@ function resolveExerciseTargets(exName){
   return hit;
 }
 
+function getEffectiveTargets(entry){
+  return resolveExerciseTargets(entry?.exerciseName || '');
+}
+
 const $ = s => document.querySelector(s);
 
 let tab = 'home';
@@ -467,7 +471,8 @@ function normalizeState(raw){
 
   const logs = Array.isArray(raw?.logs) ? raw.logs.map((l, idx) => ({
     ...l,
-    id: l.id || ('log_' + idx + '_' + (l.date || Date.now()))
+    id: l.id || ('log_' + idx + '_' + (l.date || Date.now())),
+    targets: resolveExerciseTargets(l.exerciseName || '')
   })) : [];
 
   const maxLifts = (raw?.maxLifts && typeof raw.maxLifts === 'object') ? raw.maxLifts : {};
@@ -533,7 +538,7 @@ function getLogTotalSeconds(logEntry){
 }
 
 function calcSetXpForMuscle(logEntry, mId){
-  const targets = Array.isArray(logEntry.targets) ? logEntry.targets : resolveExerciseTargets(logEntry.exerciseName || '');
+  const targets = getEffectiveTargets(logEntry);
   const hit = targets.find(t => t[0] === mId);
   if (!hit) return 0;
 
@@ -575,7 +580,7 @@ function muscleScore(mId, logsArr = state.logs, maxLiftsObj = state.maxLifts, bw
   let peakWeighted1RM = 0;
 
   logsArr.forEach(l => {
-    const targets = Array.isArray(l.targets) ? l.targets : resolveExerciseTargets(l.exerciseName || '');
+    const targets = getEffectiveTargets(l);
     const hit = targets.find(t => t[0] === mId);
     if (hit){
       const wFactor = Number(hit[1]) || 0;
@@ -596,7 +601,7 @@ function muscleScore(mId, logsArr = state.logs, maxLiftsObj = state.maxLifts, bw
   Object.values(maxLiftsObj || {}).forEach(ml => {
     const kg = Number(ml.maxKg) || 0;
     if (kg <= 0) return;
-    const targets = Array.isArray(ml.targets) ? ml.targets : resolveExerciseTargets(ml.name || '');
+    const targets = resolveExerciseTargets(ml.name || '');
     const hit = targets.find(t => t[0] === mId);
     if (hit){
       const wFactor = Number(hit[1]) || 0;
@@ -1179,7 +1184,7 @@ function viewTrain(){
       ${maxEntries.length ? `
         <div style="margin-top:12px">
           ${maxEntries.map(([key, ml]) => {
-            const tgs = (ml.targets || []).map(([id, w]) => `${MUSCLES.find(m=>m.id===id)?.name || id} ${Math.round(w*100)}%`).join(' · ');
+            const tgs = resolveExerciseTargets(ml.name || '').map(([id, w]) => `${MUSCLES.find(m=>m.id===id)?.name || id} ${Math.round(w*100)}%`).join(' · ');
             return `<div class="listrow">
               <div class="grow"><b>${ml.name}</b><small>${tgs}</small></div>
               <div class="row" style="gap:6px">
@@ -1216,7 +1221,7 @@ function viewTrain(){
           <span class="badge" style="color:var(--lime);border-color:#c7ff4344">${Math.round(g.kg).toLocaleString('it')} kg</span>
         </div>
         ${g.items.map(item => {
-          const tgs = Array.isArray(item.targets) ? item.targets : resolveExerciseTargets(item.exerciseName || '');
+          const tgs = getEffectiveTargets(item);
           const labels = tgs.map(([id, w]) => {
             const mName = MUSCLES.find(m=>m.id===id)?.name || id;
             const xp = calcSetXpForMuscle(item, id);
@@ -2079,7 +2084,7 @@ render();
 
 if ('serviceWorker' in navigator){
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js?v=17').catch(() => {});
+    navigator.serviceWorker.register('/sw.js?v=18').catch(() => {});
   });
 }
 
