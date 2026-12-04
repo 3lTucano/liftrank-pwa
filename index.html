@@ -365,6 +365,9 @@ function resolveExerciseTargets(exName){
 
   if (!hit.length){ add('abs',0.75); add('quads',0.65); add('chest',0.65); add('lats',0.65); }
   return hit;
+  if (/tapis.?roulant|treadmill|corsa/.test(s)){
+  add('quads',1.0); add('glutes',0.85); add('calves',0.80); add('hamstrings',0.60); add('abs',0.35);
+}
 }
 
 const $ = s => document.querySelector(s);
